@@ -53,6 +53,13 @@ export default () => {
                 <span>Travel</span>
             </div>
 
+            <div className="tab">
+                <div className="tab-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <span>Police</span>
+            </div>
+
         </div>
     );
 }
