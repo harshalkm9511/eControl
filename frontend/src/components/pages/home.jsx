@@ -1,6 +1,18 @@
 import "./home.css"
 
 export default () => {
+    let schedules = [
+        {
+            color: "red", content: "Aarti", time: "3:50"
+        },
+        {
+            color: "blue", content: "Pujaa", time: "4:50"
+        },
+        {
+            color: "green", content: "Prashaad", time: "5:50"
+        }
+    ]
+    let count = 0;
     return (
         <div className="home-container">
             <div className="pop-up-container">
@@ -43,7 +55,7 @@ export default () => {
 
                 <div className="direction">
                     <span id="quick-nav">
-                        <i class= "fa-solid fa-route btn "></i>
+                        <i class="fa-solid fa-route btn "></i>
                     </span>
                     <span id="quick-nav-text">Get Direction</span>
                 </div>
@@ -55,15 +67,25 @@ export default () => {
                     <span id="quick-nav-text">Lost & Found</span>
                 </div>
             </div>
-
+            {/* <p>Comming up</p> */}
             <div className="upcomming-schedule-container">
-                <h3>Aarti 3:50</h3>
-                <h3>Pujaa 4:00</h3>
-                <h3>Prashaad distribution 9:00</h3>
+                <p>Coming up</p>
+                <div className="upcomming-schedule-content">
+                    {schedules.map((sch) => {
+                        count++;
+                        return (
+                            <>
+                                <span className="content-row">
+                                    {/* <div style={{ "height": "10px", "width": "10px", "backgroundColor": `${sch.color}`, "borderRadius":"50%" }}></div> */}
+                                    <div>{sch.content}</div>
+                                    <div> {sch.time}</div>
+                                </span>
+                                {count < schedules.length ? <hr></hr> : null}
+                            </>
+                        )
+                    })}
+                </div>
             </div>
-            <p className="update-timing">
-                Updated 10:42 &bull; Zone B
-            </p>
         </div>
     );
 }
