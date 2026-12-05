@@ -99,7 +99,7 @@
     font-size: 25px;
     margin-bottom: 0px !important;
     font-weight: bold;
-    
+
 }
 
 .booking-donation-direction-lostfound {
@@ -111,7 +111,7 @@
     align-items: center;
 }
 
-#quick-nav{
+#quick-nav {
     height: 60px;
     width: 60px;
     border: 2px solid #9094d3;
@@ -123,15 +123,21 @@
     font-size: 28px;
     background-color: white;
 }
-#quick-nav i{
+
+#quick-nav i {
     color: white;
     -webkit-text-stroke: 2px rgb(225, 147, 0);
 }
-#quick-nav-text{
+
+#quick-nav-text {
     font-size: 12px;
     opacity: 0.7;
 }
-.booking-donation-direction-lostfound .booking, .direction, .donation, .lostFound{
+
+.booking-donation-direction-lostfound .booking,
+.direction,
+.donation,
+.lostFound {
     display: flex;
     flex-direction: column;
     justify-items: center;
@@ -141,7 +147,8 @@
 .upcomming-schedule-container {
     width: 95%;
 }
-.upcomming-schedule-container p{
+
+.upcomming-schedule-container p {
     margin: 10px 0px 20px 0px;
     font-size: 23px;
     font-weight: bold;
@@ -149,7 +156,7 @@
     text-shadow: 0px 0px 6cap rgba(0, 0, 0, 0.566);
 }
 
-.upcomming-schedule-content{
+.upcomming-schedule-content {
     border: 1px solid rgb(77, 158, 61);
     border-radius: 20px;
     background-color: white;
@@ -159,15 +166,109 @@
     padding: 20px;
 }
 
-.upcomming-schedule-content .content-row{
+.upcomming-schedule-content .content-row {
     display: flex;
     justify-content: space-between;
     margin-bottom: 10px;
     font-size: 20px;
 }
 
+.upcomming-schedule-content hr {
+    background-color: #C4A4DA !important;
+    height: 1px;
+    border: none;
+    border-radius: 50px;
+}
+
 
 .home-container p {
     /* border: 1px solid black; */
     box-shadow: none;
+}
+
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+
+    .home-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto 60px auto;
+        gap: 30px;
+    }
+
+    .pop-up-container,
+    .live-video-container,
+    .booking-donation-direction-lostfound,
+    .upcomming-schedule-container {
+        width: 85%;
+    }
+
+    .live-video-container {
+        height: 90%;
+    }
+    .pop-up-container{
+        height: 50px;
+        border-radius: 15px;
+        border-left: 4px solid rgb(239, 157, 6);
+    }
+    .pop-up-container p {
+        font-size: 20px;
+    }
+
+    .live-video-container .live-video-upper-part {
+        margin: 20px 25px 50px;
+    }
+
+    .live-video-container .live-video-lower-part {
+        margin: 0 25px 0px;
+    }
+
+    #live-darshan {
+        font-size: 32px;
+    }
+
+    #quick-nav {
+        height: 70px;
+        width: 70px;
+        font-size: 30px;
+    }
+
+    #quick-nav-text {
+        font-size: 15px;
+    }
+
+    .upcomming-schedule-content {
+        padding: 0px;
+        display: flex;
+        border: none;
+        background-color: #e2eff7fc;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    #comming-up {
+        margin: 0px auto 10px auto;
+    }
+
+    .upcomming-schedule-content .content-row {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0px;
+        font-size: 15px;
+        gap: 5px;
+        border: 2px solid #9094d3;
+        padding: 5px 15px;
+        border-radius: 15px;
+        background-color: white;
+    }
+
+    .connect-line{
+        height: 0.1em;
+        width: 100%;
+        background-color: #9094d3;
+    }
 }

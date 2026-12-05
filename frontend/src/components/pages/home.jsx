@@ -69,7 +69,7 @@ export default () => {
             </div>
             {/* <p>Comming up</p> */}
             <div className="upcomming-schedule-container">
-                <p>Coming up</p>
+                <p id="comming-up">Coming up</p>
                 <div className="upcomming-schedule-content">
                     {schedules.map((sch) => {
                         count++;
@@ -81,6 +81,7 @@ export default () => {
                                     <div> {sch.time}</div>
                                 </span>
                                 {count < schedules.length ? <hr></hr> : null}
+                                {window.innerWidth > 700 && count < schedules.length  ? <div className="connect-line"></div> : null}
                             </>
                         )
                     })}
