@@ -2,9 +2,9 @@ import "./services.css"
 
 export default () => {
     return (
-        <div className="container-services">
+        <div className="containerServices">
 
-            <div className="tab">
+            {/* <div className="tab">
                 <div className="tab-icon">
                     <i className="fa-solid fa-place-of-worship"></i>
                 </div>
@@ -58,8 +58,9 @@ export default () => {
                     <i class="fa-solid fa-shield-halved"></i>
                 </div>
                 <span>Police</span>
-            </div>
-
+            </div> */}
+            <h1>this is the servises tab</h1>
+            <br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
         </div>
     );
 }

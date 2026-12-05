@@ -77,7 +77,7 @@ export default () => {
                             <>
                                 <span className="content-row">
                                     {/* <div style={{ "height": "10px", "width": "10px", "backgroundColor": `${sch.color}`, "borderRadius":"50%" }}></div> */}
-                                    <div>{sch.content}</div>
+                                    <div>&bull;&nbsp;&nbsp;{sch.content}</div>
                                     <div> {sch.time}</div>
                                 </span>
                                 {count < schedules.length ? <hr></hr> : null}

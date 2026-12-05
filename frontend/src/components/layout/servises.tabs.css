@@ -1,0 +1,85 @@
+.container-services {
+    display: flex;
+    max-width: 50%;
+    margin: 0 auto;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 0px 10px;
+}
+
+/* .container-services::-webkit-scrollbar {
+    display: none;
+} */
+
+.container-services .tab {
+    margin: 10px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-services .tab .tab-icon {
+    width: clamp(50px, 8vw, 70px);
+    height: clamp(50px, 8vw, 70px);
+    flex-shrink: 0;
+    box-sizing: border-box;
+
+    background-color: rgb(244, 239, 239);
+    border: 3px solid #767ab9;
+    border-radius: 18px;
+    opacity: 0.9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 5px;
+    font-size: clamp(24px, 4vw, 30px);
+    color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.317);
+}
+
+.container-services .tab .tab-icon .temple {
+    -webkit-text-stroke: 2px rgba(172, 99, 51, 0.696);
+}
+
+.container-services .tab .tab-icon .medicall {
+    -webkit-text-stroke: 2px rgb(136, 132, 214);
+}
+
+.container-services .tab .tab-icon .food {
+    -webkit-text-stroke: 2px rgb(165, 162, 80);
+}
+
+.container-services .tab .tab-icon .stay {
+    -webkit-text-stroke: 2px rgba(56, 130, 122, 0.696);
+}
+
+.container-services .tab .tab-icon .sanitation {
+    -webkit-text-stroke: 2px rgb(136, 132, 214);
+}
+
+.container-services .tab .tab-icon .water {
+    -webkit-text-stroke: 2px rgba(75, 70, 228, 0.696);
+}
+
+.container-services .tab .tab-icon .travel {
+    -webkit-text-stroke: 2px rgba(173, 58, 142, 0.696);
+}
+
+.container-services .tab .tab-icon .police {
+    -webkit-text-stroke: 2px rgb(134, 169, 140);
+}
+
+#tab-label {
+    opacity: 0.6;
+    text-shadow: 0px 0px 18px rgba(0, 0, 0, 0.283);
+    font-weight: 500px;
+}
+
+@media screen and (min-width: 1024px) {
+    .container-services {
+        max-width: 100%;
+    }
+}
