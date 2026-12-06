@@ -8,16 +8,25 @@
     padding: 0px 10px;
 }
 
-/* .container-services::-webkit-scrollbar {
+.container-services::-webkit-scrollbar {
     display: none;
-} */
+}
 
 .container-services .tab {
-    margin: 10px 15px;
+    margin: 10px 5px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 5px 10px 5px 10px;
+    background-color: transparent;
+    border: none;
+   
+}
+
+.container-services .tab:hover{
+     border-bottom: 2px solid rgba(0, 0, 0, 0.39);
+        border-radius: 15px;
 }
 
 .container-services .tab .tab-icon {

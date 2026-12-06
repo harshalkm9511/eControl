@@ -49,7 +49,7 @@ export default () => {
             <div className="main-block" id="main-block">
                 {currPath === "/warkari/map" && <Map/>}
                 {currPath === "/warkari/emergency" && <EmergencyCards/>}
-                {currPath === "/warkari/services" && <ServiseTabs/>}
+                {currPath.startsWith("/warkari/services") && <ServiseTabs />}
             </div>
 
             <div className="tabs" id="tabs">

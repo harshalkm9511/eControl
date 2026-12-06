@@ -13,7 +13,7 @@ body {
 }
 
 body {
-    background-color: #C4A4DA;
+    background-color: #b890d1;
 }
 
 /* Main layout */
@@ -66,8 +66,8 @@ p {
     width: 100%;
     left: 0;
     bottom: 0;
-    border-top-right-radius: 50px;
-    border-top-left-radius: 50px;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
     box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.215);
     padding-bottom: 20px;
 }
@@ -81,8 +81,8 @@ p {
 .bottom-navbar {
     height: 90px;
     width: 100%;
-    border-top-right-radius: 50px;
-    border-top-left-radius: 50px;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
     /* background-color: rgba(223, 247, 226, 1); */
     background-color: #B5B9F0;
     position: fixed;
