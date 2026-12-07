@@ -1,0 +1,17 @@
+.sanitation-page-container {
+    border: 2px solid black;
+    width: 60%;
+    height: 65vh;
+    justify-items: center;
+    margin: 0 auto;
+}
+
+@media screen and (min-width: 1024px) {
+    .sanitation-page-container {
+        border: 2px solid black;
+        width: 100vh;
+        height: 55vh;
+        justify-items: center;
+        margin: 0 auto;
+    }
+}

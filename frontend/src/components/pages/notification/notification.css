@@ -1,8 +1,13 @@
 .scroll-container {
-    height: min(650px, 75vh);
+    height: 730px;
     overflow-y: auto;
     scrollbar-width: thin;
     scrollbar-color: transparent transparent;
+
+}
+
+.notification-container {
+    padding-bottom: 40px;
 }
 
 .scroll-container:hover {
@@ -26,36 +31,36 @@
     background-color: transparent;
 }
 
-/* Notification content */
-.content {
+.notification {
     display: flex;
+    flex-direction: column;
+    width: 350px;
+}
+
+/* Notification content */
+.notification-content {
+    display: flex;
+    gap: 20px;
     align-items: center;
-    gap: 12px;
-    min-height: 70px;
-    height: 60px !important;
-    box-sizing: border-box;
+    height: 70px;
 }
 
-.content .main-content {
-    flex: 1;
-    min-width: 0;
-    overflow-wrap: anywhere;
-}
-
-.content .main-content h3 {
+.notification-main-content h3 {
     margin: 0 !important;
+    opacity: 0.8;
 }
 
-.content .main-content p {
+.notification-main-content p {
     margin: 10px 0px 0px 0px !important;
+    opacity: 0.8;
 }
 
 /* Notification icon */
-.content .icon {
+.notification-content .icon {
     height: 50px;
     width: 50px;
     flex-shrink: 0;
-    background-color: #fc8a8c   ;
+    background-color: #fc8a8c;
     color: rgba(9, 48, 48, 1);
     display: flex;
     justify-content: center;
@@ -65,6 +70,10 @@
     margin-left: 7px;
     font-size: 23px;
 
+}
+
+.notification-content .icon i {
+    opacity: 0.8;
 }
 
 /* Notification date */
@@ -86,27 +95,30 @@
 /* Tablet and desktop */
 @media (min-width: 600px) {
     .scroll-container {
-        height: min(500px, 75vh);
+        height: min(700px, 80vh);
     }
 
-    .content {
-        gap: 16px;
+    .notification {
+        width: 700px;
     }
+
+    .notification-content {
+        height: 70px;
+    }
+
+
 }
 
 /* Small mobile screens */
 @media (max-width: 360px) {
-    .content .icon {
+    .notification-content .icon {
         height: 42px;
         width: 42px;
         border-radius: 14px;
         font-size: 20px;
         box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.263);
-        margin-left: 10px;  
+        margin-left: 10px;
     }
 
-    .content {
-        gap: 8px;
-        height: 60px !important;
-    }
+
 }

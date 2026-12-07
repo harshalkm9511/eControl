@@ -1,17 +1,11 @@
 import "./warkari.css"
 import { Outlet, useLocation } from "react-router"
-import NavLogin from "./navbars/navbar.login"
-import NavRegister from "./navbars/navbar.register"
 import NavHome from "./navbars/navbar.home"
 import BottonNav from "./navbars/navbar.botton-nav"
 import NavServices from "./navbars/navbar.servies"
 import NavMap from "./navbars/navbar.map"
 import NavNotification from "./navbars/navbar.notification"
 import NavEmergency from "./navbars/navbar.emregency"
-import Map from "../../utils/create-Map"
-import EmergencyCards from "./emergency-cards"
-import ServiseTabs from "./servises.tabs"
-
 
 export default () => {
     const location = useLocation();
@@ -22,18 +16,13 @@ export default () => {
             case "/warkari":
                 return <NavHome />;
             case "/warkari/services":
-                return <NavServices/>
+                return <NavServices />
             case "/warkari/emergency":
-                return <NavEmergency/>;
+                return <NavEmergency />;
             case "/warkari/map":
-                return <NavMap/>;
+                return <NavMap />;
             case "/warkari/notification":
-                return <NavNotification/>;
-            case "/":
-                return <NavRegister />;
-            case "/signin":
-                return <NavLogin />;
-
+                return <NavNotification />;
             default:
                 return null;
         }
@@ -44,13 +33,6 @@ export default () => {
         <div className="warkari-page">
 
             {topNav()}
-            <br />
-
-            <div className="main-block" id="main-block">
-                {currPath === "/warkari/map" && <Map/>}
-                {currPath === "/warkari/emergency" && <EmergencyCards/>}
-                {currPath.startsWith("/warkari/services") && <ServiseTabs />}
-            </div>
 
             <div className="tabs" id="tabs">
                 <div className="main-content">
@@ -60,7 +42,7 @@ export default () => {
 
             {currPath === "/warkari" ||
                 currPath === "/warkari/notification" ||
-                currPath === "/warkari/services" ||
+                currPath.startsWith("/warkari/services") ||
                 currPath === "/warkari/emergency" ||
                 currPath === "/warkari/map"
                 ? <BottonNav /> : null}

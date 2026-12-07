@@ -1,7 +1,7 @@
 .emergency-cards-container {
     height: 230px;
     width: 370px;
-    /* border: 2px solid black; */
+    border: 1px solid green;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -11,11 +11,12 @@
     background-color: rgba(241, 255, 243, 1);
     padding: 10px;
     border-radius: 16px;
-    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.384);
+    /* box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.384); */
+    margin: 0 auto;
 }
 
 .emergency-cards-container hr {
-    background-color: black;
+    background-color: green;
     width: 100%;
     border-radius: 15px;
 }
@@ -32,13 +33,15 @@
 }
 
 .emergency-cards-container .police i {
-    font-size: 25px;
+    font-size: 30px;
     text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.326);
+    opacity: 0.7;
 }
 
 .emergency-cards-container .medical i {
-    font-size: 25px;
+    font-size: 30px;
     text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.349);
+    opacity: 0.7;
 }
 
 .emergency-cards-container .police button {
@@ -68,8 +71,8 @@
 @media (min-width: 600px) {
     .emergency-cards-container {
         height: 130px;
-        width: 800px;
-        /* border: 2px solid black; */
+        width: 95%;
+        border: none;
         display: flex;
         flex-direction: row;
         justify-content: center;
@@ -78,8 +81,8 @@
         background-color: rgba(12, 78, 19, 0);
         padding: 10px;
         border-radius: 16px;
-        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0);
-
+        /* box-shadow: 0px 0px 20px rgba(0, 0, 0, 0); */
+        margin: 0 auto !important;
     }
 
     .emergency-cards-container hr {
@@ -90,7 +93,7 @@
     .medical {
         /* border: 2px solid black; */
         height: 90%;
-        width: 100%;
+        width: 90%;
         display: flex;
         justify-content: space-between;
         padding: 20px;
@@ -98,8 +101,8 @@
         /* background-color: rgba(223, 247, 226, 1); */
         background-color: white !important;
         border-radius: 15px;
-        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.384);
-    }
+        border: 1px solid green;
+        }
 
     .emergency-cards-container .medical button {
         background-color: #fc8a8c !important;

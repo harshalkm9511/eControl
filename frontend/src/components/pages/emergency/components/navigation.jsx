@@ -1,5 +1,5 @@
-import "./emergency-cards.css"
-import "../../../public/police-image.jpg"
+import "./navigation.css"
+import "../../../../../public/police-image.jpg"
 
 export default () => {
     return (

@@ -1,7 +1,8 @@
 import axios from "axios"
 import {useNavigate} from "react-router"
-import "../layout/warkari.css"
+import "../../layout/warkari.css"
 import "./authentication.css"
+import NavBar from "../../layout/navbars/navbar.login"
 
 const signin = () => {
     const navigate = useNavigate();
@@ -25,6 +26,7 @@ const signin = () => {
 
     return (
         <div className="form-container">
+            <NavBar/>
             <form onSubmit={submitLogin}>
                 <label htmlFor="email">Email: </label>
                 <input type="email" name="email" id="email" placeholder="   example@gmail.com" />

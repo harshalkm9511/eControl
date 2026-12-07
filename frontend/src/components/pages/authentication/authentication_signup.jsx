@@ -1,7 +1,8 @@
 import axios from "axios"
 import { useNavigate } from "react-router"
-import "../layout/warkari.css"
+import "../../layout/warkari.css"
 import "./authentication.css"
+import NavBar from "../../layout/navbars/navbar.register"
 
 const signup = () => {
     const navigate = useNavigate();
@@ -27,6 +28,7 @@ const signup = () => {
 
     return (
         <div className="form-container">
+            <NavBar/>
             <form onSubmit={submitSignup}>
                 
                 <label htmlFor="email">Email: </label>
