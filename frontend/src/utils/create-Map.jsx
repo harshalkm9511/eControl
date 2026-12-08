@@ -17,25 +17,14 @@ const addMap = () => {
 export default () => {
     useEffect(addMap, []);
     return (
-        <div className="map-container">
-
-            <div className="main-map" id="main-map">
-                <div className="service-filter">
-                    <button>Medical</button>
-                    <button>Food</button>
-                    <button>Live</button>
-                    <button>Toilets</button>
-                    <button>Police</button>
-                    <button>Gates</button>
-                </div>
-                <div className="filters">
-                    <i className="fa-solid fa-layer-group services"></i>
-                </div>
-                <div className="map-compass">
-                    <i class="fa-regular fa-compass"></i>
-                </div>
-                <div className="map-direction"><i className="fa-solid fa-diamond-turn-right"></i></div>
+        <div className="main-map" id="main-map">
+            {/* <div className="filters">
+                <i className="fa-solid fa-layer-group services"></i>
             </div>
+            <div className="map-compass">
+                <i class="fa-regular fa-compass"></i>
+            </div>
+            <div className="map-direction"><i className="fa-solid fa-diamond-turn-right"></i></div> */}
         </div>
     );
 }

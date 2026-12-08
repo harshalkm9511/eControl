@@ -20,9 +20,9 @@
     padding: 10px;
     font-size: 20px;
     border-radius: 15px;
-    border: 2px solid green;
+    border: 2px solid #9094d3;
     box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.244);
-    background-color: #e2eff7fc ;
+    background-color: white ;
 }
 
 .select-call-buttons button {
@@ -65,13 +65,13 @@
 }
 
 .emergency-page-container .other-details-textarea textarea {
-    background-color: #e2eff7fc !important;
+    background-color: white;
     height: 70px;
     width: 340px;
     border-radius: 15px;  
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.292);
     padding: 10px;
-    border: 2px solid green;
+    border: 2px solid #9094d3;
     margin: 10px 0px;
 }
 
@@ -101,9 +101,9 @@
         font-size: 20px;
         border-radius: 15px;
         margin-right: 100px;
-        border: 2px solid green;
+        border: 2px solid #9094d3;
         box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.244);
-        background-color: #e2eff7fc;
+        background-color: white;
     }
 
     .select-call-buttons button {
@@ -122,9 +122,9 @@
     }
 
     .emergency-page-container .circular-sos {
-        background-color: #e24b4a;
+        background-color: #f50a0a9d;
         height: 30%;
-        width: 30%;
+        width: 90%;
         border-radius: 50px;
         display: flex;
         justify-content: center;
@@ -149,7 +149,7 @@
         border-radius: 15px;
         box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.292);
         padding: 10px;
-        border: 2px solid green;
+        border: 2px solid #9094d3;
         margin: 10px 0px;
     }
 

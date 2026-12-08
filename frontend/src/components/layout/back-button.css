@@ -1,14 +1,10 @@
-.back-button{
-    /* height: "20px",
-    width: "20px",
-    // backgroundColor: "red"
-    fontSize:"23px" */
+.back-button {
     height: 20px;
     width: fit-content;
     font-size: 20px;
-    
+
 }
 
-.back-button i{
+.back-button i {
     text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.776);
 }

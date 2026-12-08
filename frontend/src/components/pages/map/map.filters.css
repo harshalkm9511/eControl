@@ -1,0 +1,23 @@
+.service-filter {
+   display: flex;
+   justify-content: space-between;
+   align-content: center;
+   height: 100%;
+   width: 100%;
+   gap: 0px;
+}
+
+.service-filter button {
+    flex-shrink: 0;
+    width: fit-content;
+    height: fit-content;
+    padding: 5px 7px;
+    
+    border-radius: 13px;
+    border: 1px solid rgba(0, 0, 0, 0.416);
+    background-color: rgb(165, 193, 244);
+}
+
+.service-filter button:hover {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.326);
+}
