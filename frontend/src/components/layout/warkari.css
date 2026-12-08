@@ -179,7 +179,7 @@ p {
 
     .main-content {
         gap: 40px;
-        padding-top: 0px;
+        padding-top: 5px !important;
     }
 }
 

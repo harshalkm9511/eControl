@@ -4,8 +4,8 @@
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 0fr 5fr 5fr;
-    gap: 15px;
-  
+    gap: 12px;
+    padding-top: 7px;
 }
 
 .map-filters {

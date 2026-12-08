@@ -1,5 +1,6 @@
 .main-content {
     gap: 50px;
+    padding-top: 10px !important;
 }
 
 @media (min-width: 1024px) {

@@ -18,13 +18,17 @@ export default () => {
     useEffect(addMap, []);
     return (
         <div className="main-map" id="main-map">
-            {/* <div className="filters">
-                <i className="fa-solid fa-layer-group services"></i>
+            <div className="map-inside-filters">
+                <div className="map-layers-filter">
+                    <i className="fa-solid fa-layer-group services"></i>
+                </div>
+                <div className="map-compass-filter">
+                    <i class="fa-regular fa-compass"></i>
+                </div>
+                <div className="map-direction-filter">
+                    <i className="fa-solid fa-diamond-turn-right"></i>
+                </div>
             </div>
-            <div className="map-compass">
-                <i class="fa-regular fa-compass"></i>
-            </div>
-            <div className="map-direction"><i className="fa-solid fa-diamond-turn-right"></i></div> */}
         </div>
     );
 }
