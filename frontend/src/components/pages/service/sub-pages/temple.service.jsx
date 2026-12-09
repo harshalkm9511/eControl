@@ -55,7 +55,12 @@ export default () => {
                 </div>
                 <button>Watch&nbsp;<i class="fa-solid fa-arrow-right-long"></i></button>
             </div>
-            <div className="temple-actions"></div>
+
+            <div className="temple-actions">
+                <div className="temple-action-cards"><span className="temple-action-icons"><i class="fa-solid fa-place-of-worship"></i></span><p>Darshan</p></div>
+                <div className="temple-action-cards"><span className="temple-action-icons"><i class="fa-solid fa-fire-flame-curved"></i></span><p>Pujaa</p></div>
+                <div className="temple-action-cards"><span className="temple-action-icons"><i class="fa-solid fa-hand-holding-dollar"></i></span><p>Donate</p></div>
+            </div>
             <div className="temple-rest-elmt-scroll"></div>
         </div>
     )
