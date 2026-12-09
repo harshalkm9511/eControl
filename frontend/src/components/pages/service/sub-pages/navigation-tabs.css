@@ -1,6 +1,6 @@
 .container-services {
     display: flex;
-    max-width: 50%;
+    max-width: 65%;
     margin: 0 auto;
     overflow-x: scroll;
     scrollbar-width: none;

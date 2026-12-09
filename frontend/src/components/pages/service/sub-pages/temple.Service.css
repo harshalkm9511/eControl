@@ -1,16 +1,243 @@
 .temple-page-container {
-    width: 100%;
     height: 100%;
-    justify-items: center;
-    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
 }
 
-@media screen and (min-width: 1024px) {
+/* Current status card */
+.temple-live-status {
+    display: grid;
+    height: 16%;
+    width: 95%;
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid rgba(0, 128, 0, 0.511);
+    justify-self: center;
+    padding: 10px;
+
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 5fr 5fr 4fr;
+
+    align-items: center;
+    align-content: center;
+
+    /* box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.242); */
+}
+
+#status-label {
+    font-size: 0.5rem;
+}
+
+#status-content-label {
+    font-size: 0.8rem;
+}
+
+.temple-status-block {
+    font-size: 0.4rem;
+    justify-items: start;
+}
+
+.temple-status-block>p {
+    text-shadow: none;
+    margin: 4px 0px 5px 0px !important;
+    padding: 0 !important;
+    opacity: 0.8 !important;
+}
+
+.block-1 {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.block-1 i {
+    color: green;
+}
+
+.block-2 {
+    grid-row: 1;
+    grid-column: 2;
+}
+
+.block-2 i {
+    color: green;
+}
+
+.block-3 i {
+    color: green;
+}
+
+.block-3 {
+    grid-row: 1;
+    grid-column: 3;
+    margin-left: 10px;
+}
+
+.block-4 {
+    grid-row: 2;
+    grid-column: 3;
+    margin-left: 10px;
+}
+
+.block-4 i {
+    color: green;
+}
+
+.block-5 {
+    grid-row: 2;
+    grid-column: 1 / 3;
+
+    border: 1px solid rgb(188, 124, 4);
+    border-left: 4px solid rgb(188, 124, 4);
+    border-radius: 10px;
+    width: 99%;
+    height: 75%;
+    padding: 5px;
+
+    display: flex;
+    align-items: center;
+    font-size: 0.6rem !important;
+    background-color: rgba(242, 222, 180, 0.534);
+}
+
+.block-5 i {
+    color: rgb(188, 124, 4);
+}
+
+/* Live video player */
+.temple-live-darshan {
+    border: 1px solid rgba(0, 128, 0, 0.511);
+    height: 20%;
+    width: 95%;
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: white;
+}
+
+.live-video-card {
+    height: 100%;
+    width: 50%;
+    border: 1px solid black;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    background: linear-gradient(135deg,
+            #155e4b 0%,
+            #0b493b 100%);
+}
+
+#live-card-btn {
+    position: absolute;
+    top: 7px;
+    left: 7px;
+
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 3px 7px;
+    background-color: rgb(249, 187, 87);
+    font-size: 0.6rem;
+    justify-content: center;
+}
+
+#temple-live-player {
+    border: 1px solid rgba(246, 247, 248, 0.712);
+    height: 25px;
+    width: 25px;
+    font-size: 0.7rem;
+
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    justify-content: center;
+    background-color: rgba(246, 247, 248, 0.712);
+
+}
+
+.temple-live-darshan button {
+    height: fit-content;
+    width: fit-content;
+    padding: 7px 10px;
+    border-radius: 15px;
+    background-color:#78df7b77;
+    border: none;
+}
+
+.temple-live-darshan p {
+    opacity: 0.7;
+    margin: 10px;
+    text-shadow: none;
+}
+
+
+@media (min-width: 393px) and (max-width: 599px) {
+    .temple-status-block {
+        font-size: 0.6rem;
+    }
+}
+
+/* Tablet and desktop */
+
+@media (min-width: 600px) {
     .temple-page-container {
-        /* border: 2px solid black; */
-        width: 100vh;
-        height: 55vh;
+        width: 100%;
+        height: 100%;
+    }
+
+    .temple-live-status {
+        height: 12%;
+        width: 95%;
+        padding: 7px;
+
+        grid-template-rows: 1fr;
+        grid-template-columns: 2fr 2fr 2fr 2fr 5fr;
+
+        align-items: center;
         justify-items: center;
-        margin: 0 auto;
+    }
+
+    .temple-status-block {
+        font-size: 0.6rem !important;
+    }
+
+    .block-1 {
+        grid-row: 1;
+        grid-column: 1;
+    }
+
+    .block-2 {
+        grid-row: 1;
+        grid-column: 2;
+    }
+
+    .block-3 {
+        grid-row: 1;
+        grid-column: 3;
+    }
+
+    .block-4 {
+        grid-row: 1;
+        grid-column: 4;
+    }
+
+    .block-5 {
+        grid-row: 1;
+        grid-column: 5;
+
+        width: 100%;
+        height: 90%;
+        padding: 10px 5px;
+
+        opacity: 0.8;
+        font-size: 0.7rem !important;
     }
 }
