@@ -5,6 +5,7 @@
     flex-direction: column;
     align-items: center;
     gap: 10px;
+    overflow-y: scroll;
 }
 
 /* Current status card */
@@ -181,8 +182,8 @@
 .temple-actions {
     /* border: 1px solid rgba(0, 128, 0, 0.511); */
     display: flex;
-    height: 17%;
-    width: 90%;
+    height: 16%;
+    width: 95%;
     /* padding: 5px 10px; */
     justify-content: space-between;
     align-items: center;
@@ -190,8 +191,8 @@
 
 .temple-action-cards {
     border: 1px solid rgba(0, 128, 0, 0.489);
-    height: 90%;
-    width: 27%;
+    height: 100%;
+    width: 30%;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
@@ -210,7 +211,7 @@
     height: 50px;
     width: 50px;
     border-radius: 50%;
-    background-color: #78df7b4a;
+    background-color: #78df7b3a;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -218,6 +219,115 @@
     color: #78df7b4a;
     -webkit-text-stroke: 2px rgb(1, 98, 1);
     font-size: 1.5rem;
+}
+
+/* REST SCROLABLE CONTENT started pasting */
+.temple-rest-elmt-grid {
+    width: 95%;
+    height: 43%;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    gap: 10px;
+    box-sizing: border-box;
+}
+
+.temple-upcomming-schedule-content {
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid rgba(0, 128, 0, 0.489);
+    font-size: 0.8rem;
+    border-radius: 12px;
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 5px 20px;
+
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.temple-upcomming-schedule-content p {
+    margin: 10px 0px;
+    font-size: 1rem;
+    font-weight: bold;
+    opacity: 0.7;
+    text-shadow: 0px 0px 6cap rgba(0, 0, 0, 0.566);
+}
+
+.temple-upcomming-schedule-content .temple-content-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    /* margin-bottom: 10px; */
+}
+
+#active-schedule {
+    background-color: rgba(242, 222, 180, 0.534);
+    border-radius: 10px;
+}
+
+/* RECOMMENDATION - CARD */
+.temple-path-recommendation-card {
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid rgba(0, 128, 0, 0.489);
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 10px;
+    gap: 10px;
+
+    background-color: white;
+
+    grid-row: 2;
+    grid-column: 1;
+}
+
+.recommendation-card-row-1 {
+    display: flex;
+    gap: 10px;
+    font-size: 0.8rem;
+    align-items: center;
+}
+
+#recommendation-map-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #78df7b3a;
+}
+
+#recommendation-map-icon i {
+    font-size: 1rem;
+}
+
+#recommendation-icon-label {
+    font-size: 1rem;
+}
+
+.recommendation-card-row-2 {
+    padding: 10px;
+    border-radius: 15px;
+    background-color: white;
+    border: 1px solid rgb(18, 142, 18);
 }
 
 @media (min-width: 393px) and (max-width: 599px) {
@@ -236,12 +346,7 @@
 
     .temple-action-cards {
         height: 100%;
-        width: 27%;
-    }
-
-    .temple-page-container {
-        width: 100%;
-        height: 100%;
+        width: 32%;
     }
 
     .temple-live-status {
@@ -291,4 +396,36 @@
         opacity: 0.8;
         font-size: 0.7rem !important;
     }
+
+    .temple-path-recommendation-card {
+        height: 50%;
+        width: 40%;
+    }
+
+    .temple-rest-elmt-grid {
+        width: 95%;
+        height: 43%;
+
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+
+        gap: 15px;
+    }
+
+    .temple-upcomming-schedule-content {
+        width: 100%;
+        height: 80%;
+
+        grid-row: 1;
+        grid-column: 1;
+    }
+
+    .temple-path-recommendation-card {
+        width: 100%;
+        height: 80%;
+
+        grid-row: 1;
+        grid-column: 2;
+    }
+
 }

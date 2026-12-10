@@ -1,5 +1,18 @@
 import "./temple.Service.css"
 export default () => {
+    let schedules = [
+        {
+            color: "red", content: "Aarti", time: "3:50", activeSchedule: "active-schedule"
+        },
+        {
+            color: "blue", content: "Pujaa", time: "4:50"
+        },
+        {
+            color: "green", content: "Prashaad", time: "5:50"
+        }
+    ]
+    let count = 0;
+
     return (
         <div className="temple-page-container">
 
@@ -61,7 +74,40 @@ export default () => {
                 <div className="temple-action-cards"><span className="temple-action-icons"><i class="fa-solid fa-fire-flame-curved"></i></span><p>Pujaa</p></div>
                 <div className="temple-action-cards"><span className="temple-action-icons"><i class="fa-solid fa-hand-holding-dollar"></i></span><p>Donate</p></div>
             </div>
-            <div className="temple-rest-elmt-scroll"></div>
+
+            <div className="temple-rest-elmt-grid">
+                <div className="temple-upcomming-schedule-content">
+                    <p id="temple-comming-up">Coming up</p>
+                    {schedules.map((sch) => {
+                        count++;
+                        return (
+                            <>
+                                <span className="temple-content-row" id={sch.activeSchedule}>
+                                    {/* <div style={{ "height": "10px", "width": "10px", "backgroundColor": `${sch.color}`, "borderRadius":"50%" }}></div> */}
+                                    <div>&bull;&nbsp;&nbsp;{sch.content}</div>
+                                    <div> {sch.time}</div>
+                                </span>
+                                {window.innerWidth > 700 && count < schedules.length ? <div className="temple-connect-line"></div> : null}
+                            </>
+                        )
+                    })}
+                </div>
+
+                <div className="temple-path-recommendation-card">
+                    <div className="recommendation-card-row-1">
+                        <div id="recommendation-map-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <span>
+                            <span id="recommendation-icon-label"><b>Recommendation gate</b></span><br />
+                            <span>Gate 1, about 300 m you</span>
+                        </span>
+                    </div>
+                    <button className="recommendation-card-row-2">
+                        <span><i class="fa-solid fa-route"></i> Get direction</span>
+                    </button>
+                </div>
+                <div></div>
+                <div></div>
+            </div>
         </div>
     )
 }

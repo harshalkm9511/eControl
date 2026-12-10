@@ -246,7 +246,7 @@
         padding: 0px;
         display: flex;
         border: none;
-        background-color: #e2eff7fc;
+        background-color:transparent;
         justify-content: center;
         align-items: center;
         margin-bottom: 20px;
