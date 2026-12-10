@@ -4,7 +4,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
+    gap: 15px;
     overflow-y: scroll;
 }
 
@@ -187,6 +187,7 @@
     /* padding: 5px 10px; */
     justify-content: space-between;
     align-items: center;
+    flex-shrink: 0;
 }
 
 .temple-action-cards {
@@ -224,7 +225,8 @@
 /* REST SCROLABLE CONTENT started pasting */
 .temple-rest-elmt-grid {
     width: 95%;
-    height: 43%;
+    /* height: 43%; */
+    height: auto;
 
     display: grid;
     grid-template-columns: 1fr;
@@ -290,7 +292,7 @@
     justify-content: center;
 
     padding: 10px;
-    gap: 10px;
+    gap: 20px;
 
     background-color: white;
 
@@ -327,7 +329,192 @@
     padding: 10px;
     border-radius: 15px;
     background-color: white;
-    border: 1px solid rgb(18, 142, 18);
+    border: 1px solid rgb(23, 130, 23);
+    font-size: 1rem;
+}
+.recommendation-card-row-2 i{
+    color: green;
+}
+
+
+/* RULES & GUIDLINES  */
+.temple-rules-container {
+    width: 100%;
+    border: 1px solid rgba(0, 128, 0, 0.489);
+    border-radius: 12px;
+}
+
+.details-container {
+    width: 100%;
+    border: 1px solid rgba(0, 150, 100, 0.2);
+    border-radius: 12px;
+    background: white;
+}
+
+/* Remove default marker */
+.details-container summary {
+    list-style: none;
+}
+
+.details-container summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Summary layout */
+.details-container summary {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Icon container */
+.rules-icon {
+    height: 42px;
+    width: 42px;
+    min-width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e1f5ee;
+    color: #16866d;
+    border-radius: 13px;
+    font-size: 19px;
+}
+
+/* Heading */
+#rules-text {
+    font-size: 16px;
+    font-weight: 650;
+    color: #304c27;
+}
+
+/* Dropdown arrow */
+.details-container summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 1px solid #61776a;
+    border-bottom: 1px solid #61776a;
+    transform: rotate(45deg);
+    margin-left: auto;
+    margin-right: 5px;
+    margin-top: -5px;
+    transition: transform 0.3s ease;
+}
+
+.details-container[open] summary::after {
+    transform: rotate(225deg);
+    margin-top: 5px;
+}
+
+/* Expanded content */
+.rules-content {
+    padding: 12px 18px 12px 0px;
+    border-top: 1px solid #edf2ee;
+}
+
+.help-desk-container {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    padding: 16px 18px 14px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 128, 0, 0.489);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #1c2420;
+}
+
+/* Top row: icon, title, call button */
+.Help-desk-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-headset {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #e6f4ed;
+    color: #1f7a55;
+    font-size: 18px;
+}
+
+.help-desk-title {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+#help-caption {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1c2420;
+    line-height: 1.25;
+}
+
+.help-desk-verified {
+    font-size: 13px;
+    color: #6b7770;
+    margin-top: 2px;
+}
+
+/* Call pill button */
+.Help-desk-content button {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    background: #e6f4ed;
+    color: #1f7a55;
+    border: 1px solid #bfe3d1;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.Help-desk-content button:hover {
+    background: #d4ecdf;
+}
+
+/* Divider */
+.help-desk-container hr {
+    border: none;
+    border-top: 1px solid #edf1ee;
+    margin: 14px 0 10px;
+}
+
+/* Bottom row: prompt text and report link */
+.help-desk-examples {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    color: #6b7770;
+}
+
+#makeItGreen {
+    color: #1f7a55;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+#makeItGreen:hover {
+    text-decoration: underline;
 }
 
 @media (min-width: 393px) and (max-width: 599px) {
@@ -414,7 +601,7 @@
 
     .temple-upcomming-schedule-content {
         width: 100%;
-        height: 80%;
+        height: 100%;
 
         grid-row: 1;
         grid-column: 1;
@@ -422,10 +609,14 @@
 
     .temple-path-recommendation-card {
         width: 100%;
-        height: 80%;
+        height: 100%;
 
         grid-row: 1;
         grid-column: 2;
+    }
+
+    .help-desk-container, .temple-rules-container{
+        height: fit-content;
     }
 
 }

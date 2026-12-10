@@ -105,8 +105,47 @@ export default () => {
                         <span><i class="fa-solid fa-route"></i> Get direction</span>
                     </button>
                 </div>
-                <div></div>
-                <div></div>
+
+                <div className="temple-rules-container">
+                    <details className="details-container">
+                        <summary>
+                            <div className="rules-icon">
+                                <i className="fa-solid fa-scroll"></i>
+                            </div>
+                            <span id="rules-text">
+                                Rules and guidelines
+                            </span>
+                        </summary>
+                        <div className="rules-content">
+                            <ul>
+                                <li>Remove footwear at the shoe counter before entering.</li>
+                                <li>Leave bags, food, and sharp items at the counter or locker.</li>
+                                <li>Dress modestly, as per the temple's dress guidance.</li>
+                                <li>Keep phones on silent. Photograph only where permitted.</li>
+                                <li>Stay quiet during aarti and rituals, and don't block the path.</li>
+                                <li>Use your assigned gate and keep moving in the queue.</li>
+                                <li>Keep children close. Use the assistance lane if needed.</li>
+                                <li>Follow the instructions of temple staff and volunteers.</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+
+                <div className="help-desk-container">
+                    <div className="Help-desk-content">
+                        <div className="icon-headset">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <span id="help-caption"> Temple help desk</span>
+                        <button><i class="fa-solid fa-phone"></i>&nbsp; Call</button>
+
+                    </div>
+                    <hr />
+                    <div className="help-desk-examples">
+                        <span>Someone missing from your group ?</span>
+                        <span id="makeItGreen"><b>Lost someone ? Report</b></span>
+                    </div>
+                </div>
             </div>
         </div>
     )
