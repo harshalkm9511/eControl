@@ -5,27 +5,44 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    
-    gap: 10px;
+    gap: 15px;
     overflow-y: scroll;
 }
 
+.medical-middle-content-grid {
+    width: 95%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: start;
+    margin: 0 auto;
+    justify-items: center;
+}
+
+.medical-middle-content-grid>* {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    box-sizing: border-box;
+}
+
+
 .medical-emergency-buttons-container {
-    border: 1px solid rgba(0, 128, 0, 0.32);
-    height: 13%;
+    /* border: 1px solid rgba(0, 128, 0, 0.511); */
+    height: 7%;
     width: 95%;
     border-radius: 12px;
     align-items: center;
     display: flex;
     justify-content: center;
-    background-color: white;
+    /* background-color: white; */
     gap: 4%;
     flex-shrink: 0;
 }
 
 .medical-emergency-buttons-container button {
-    height: 62%;
-    width: 44%;
+    height: 100%;
+    width: 50%;
     border-radius: 15px;
     background-color: transparent;
     font-weight: bold;
@@ -38,88 +55,565 @@
 }
 
 .medical-emergency-buttons-container #ambulance-108 {
-    background-color: #1e390deb;
+    background: #173b08;
     color: rgba(255, 255, 255, 0.82);
+
 }
 
 .medical-emergency-buttons-container #general-emergency {
     color: rgba(0, 0, 0, 0.701);
-
+    background-color: white;
 }
 
+/* Main choice card */
 .medical-item-choice-card {
-    /* border: 1px solid black; */
-    width: 95%;
-    height: 30%;
+    width: 100%;
+    height: auto;
+    min-height: 0;
     flex-shrink: 0;
 }
 
+/* Heading */
 .medical-grid-name {
-    height: 35px;
-    font-size: 1rem;
+    height: 10%;
     width: 100%;
     display: flex;
     align-items: center;
-    opacity: 0.7;
-    /* font-weight: 600; */
     padding-left: 2px;
+    padding-bottom: 5px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1c3515;
+    opacity: 0.8;
 }
 
+/* Grid layout */
 .medical-choices-tile-container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 2fr 2fr;
-    height: 80%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, 65px);
+    gap: 8px;
     width: 100%;
-    place-items: center;
-    margin: 0 auto;
-    gap: 13px;
+    height: auto;
+    margin-top: 5px;
 }
 
-
+/* Individual tiles */
 .medical-choice-tile {
-    border: 1px solid rgba(0, 128, 0, 0.308);
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(0, 128, 0, 0.288);
+    border-radius: 18px;
+    background-color: #ffffff;
+
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 5px;
-    height: 100%;
-    width: 100%;
     justify-content: center;
-    align-content: center;
-    border-radius: 12px;
-    background-color: white;
+    align-items: center;
+    gap: 8px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
 }
+
+/* Icons */
 .medical-choice-tile i {
-    color:  rgb(13, 130, 13);
-    font-size: 1.1rem;
+    color: #087e67;
+    font-size: 1.4rem;
 }
 
+/* Tile captions */
 #choice-tile-caption {
-    font-size: 0.7rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #263f1c;
+    text-align: center;
+    opacity: 0.7;
 }
 
-.medical-choice-card-result{
-    width: 95%;
-    height: fit-content;
-    padding: 10px;
-    border: 1px solid black;
-    background-color: white;
+/* Selected / focused tile */
+.medical-choice-tile:focus {
+    outline: none;
+    border: 2px solid #087e67;
+    background-color: #e0f4ee;
+}
+
+/* Hover effect */
+.medical-choice-tile:hover {
+    border-color: #087e67;
+    background-color: #f0faf6;
+}
+
+/* Selected tile hover */
+.medical-choice-tile:focus:hover {
+    background-color: #e0f4ee;
+}
+
+
+/* Main result card */
+.medical-choice-card-result {
+    width: 100%;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 128, 0, 0.511);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex-shrink: 0;
+}
+
+/* Result heading */
+#choice-result-caption {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: bold;
+    opacity: 0.8;
+    color: #183b16;
+}
+
+/* Steps container */
+.steps-list ol {
+    list-style: none;
+    counter-reset: step;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Individual steps */
+.steps-list li {
+    counter-increment: step;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #30472a;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+/* Numbered light-green circles */
+.steps-list li::before {
+    content: counter(step);
+    min-width: 29px;
+    height: 29px;
+    border-radius: 50%;
+    background: #e0f4ee;
+    color: #16856d;
+    display: grid;
+    place-items: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Warning message */
+#result-warning {
+    background: #fff0d9;
+    border: 1px solid #f4d49b;
+    border-radius: 13px;
+    padding: 12px 14px;
+    margin: 0;
+    color: #66451e;
+    font-size: 0.7rem;
+    line-height: 1.5;
+}
+
+/* Call 108 button */
+#result-ambulance-108 {
+    width: 100%;
+    min-height: 52px;
+    border: none;
+    border-radius: 15px;
+    background: #173b08;
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Find nearest camp button */
+#result-camp-btn {
+    width: 100%;
+    min-height: 52px;
+    border: 1.5px solid #16856da0;
+    border-radius: 15px;
+    background: white;
+    color: #087e67;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Button hover effects */
+#result-ambulance-108:hover {
+    background: #245510;
+}
+
+#result-camp-btn:hover {
+    background: #eaf8f3;
+}
+
+/* Main hospital container */
+.hospital-card-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+/* Hospital referral heading */
+#hosp-ref-cap {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #203d18;
+    opacity: 0.8;
+    text-shadow: none;
+}
+
+/* Hospital referral card */
+.hosp-ref-cont {
+    width: 100%;
+    min-height: 90px;
+    padding: 12px 16px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 128, 0, 0.20);
+    border-radius: 15px;
+}
+
+/* Hospital icon container */
+#icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+
+    display: grid;
+    place-items: center;
+
+    background-color: #e0f4ee;
+    border-radius: 16px;
+
+}
+
+#icon i {
+    font-size: 1.35rem;
+    color: #087e67;
+
+}
+
+/* Hospital text container */
+#text {
+    flex: 1;
+    min-width: 0;
+}
+
+#hosp-cap-1 {
+    margin: 0 0 3px 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #203d18;
+    text-shadow: none;
+}
+
+#hosp-cap-2 {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #63796f;
+    text-shadow: none;
+}
+
+/* Direction icon */
+#dir-btn {
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+
+    display: grid;
+    place-items: center;
+
+    color: #087e67;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+#dir-btn i {
+    font-size: 1.3rem;
+}
+
+.heat-hydration-card {
+    width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+    background: white;
+    border: 1px solid #d5eee3;
+    border-radius: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    flex-shrink: 0;
+    height: 100%;
+}
+
+/* Header */
+.heat-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2eee8;
+    cursor: pointer;
+    list-style: none;
+}
+
+.heat-card-header::-webkit-details-marker {
+    display: none;
+}
+
+.heat-header-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 13px;
+    background: #e0f4ee;
+    display: grid;
+    place-items: center;
+    color: #16856d;
+}
+
+.heat-header-text {
+    flex: 1;
+}
+
+.heat-header-text h3 {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #203d18;
+}
+
+.heat-header-text p {
+    margin: 3px 0 0;
+    font-size: 0.75rem;
+    color: #718278;
+}
+
+/* Arrow */
+.heat-toggle-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #f0f5f1;
+    color: #42634e;
+    display: grid;
+    place-items: center;
+}
+
+.heat-toggle-btn i {
+    transition: transform 0.2s ease;
+}
+
+.heat-hydration-card:not([open]) .heat-toggle-btn i {
+    transform: rotate(180deg);
+}
+
+/* Content */
+.heat-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 2px;
+}
+
+/* Steps */
+.heat-steps-list {
+    list-style: none;
+    counter-reset: heat-step;
+    padding: 0;
+    margin: 0;
+}
+
+.heat-steps-list li {
+    counter-increment: heat-step;
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2eee8;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #40563a;
+}
+
+.heat-steps-list li::before {
+    content: counter(heat-step);
+    width: 21px;
+    height: 21px;
+    min-width: 21px;
+    border-radius: 50%;
+    background: #e0f4ee;
+    color: #16856d;
+    display: grid;
+    place-items: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+/* Warning */
+.heat-warning-container {
+    padding: 11px;
+    border: 1px solid #f4dfbd;
+    background: #fff6e9;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.heat-warning-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #68491f;
+    font-size: 0.8rem;
+}
+
+.heat-warning-heading i,
+.heat-warning-item i {
+    color: #c98a25;
+}
+
+.heat-warning-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.heat-warning-item i {
+    font-size: 0.85rem;
+    margin-top: 3px;
+    min-width: 12px;
+}
+
+.heat-warning-item p {
+    margin: 0;
+    font-size: 0.75rem;
+    line-height: 1.35;
+    color: #72552e;
+}
+
+/* Heat stroke alert */
+.heat-stroke-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px;
+    background: #173b08;
     border-radius: 12px;
 }
 
+.heat-stroke-alert i {
+    color: #e8a52d;
+    font-size: 0.9rem;
+    margin-top: 2px;
+}
+
+.heat-stroke-alert p {
+    margin: 0;
+    color: white;
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+/* Footer */
+.heat-card-footer {
+    padding-top: 12px;
+}
+
+.heat-card-footer span {
+    font-size: 0.7rem;
+    color: #718278;
+}
+
+#decleration-text{
+    width: 95%;
+    padding: 10px 20px;
+    margin: 0px;
+    font-size: 0.8rem;
+    text-shadow: none;
+    opacity: 0.7;
+    text-align: center;
+}
 
 
 @media (min-width: 600px) {
     .medical-emergency-buttons-container {
-        height: 14%;
+        height: 10%;
         width: 95%;
         gap: 1.5%;
     }
 
     .medical-emergency-buttons-container button {
-        width: 47%;
-        border-radius: 10px;
+        width: 50%;
+        border-radius: 15px;
+    }
 
+
+
+    .medical-item-choice-card {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        flex-shrink: 0;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 128, 0, 0.516);
+        padding: 10px;
+        background-color: white;
+    }
+
+    .medical-choices-tile-container {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(2, 42%);
+        row-gap: 5%;
+        column-gap: 5%;
+        width: 100%;
+        height: 88%;
+        margin-top: 5px;
+        
+        padding: 20px 10px;
+        
+        
+    }
+
+    .hosp-ref-cont {
+        min-height: 100px;
+        padding: 16px 20px;
+        gap: 18px;
+    }
+
+    #icon {
+        width: 53px;
+        height: 53px;
+        min-width: 53px;
+    }
+
+    #hosp-cap-1 {
+        font-size: 1.2rem;
+    }
+
+    #hosp-cap-2 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 599px) {
+    .medical-middle-content-grid {
+        grid-template-columns: 1fr;
     }
 }

@@ -53,6 +53,15 @@ export default () => {
         }
     }
 
+    const steps = [
+        "Carry a full water bottle. Refill it at water points.",
+        "Sip water every 15 minutes, even when you aren't thirsty.",
+        "Walk early or in the evening. Rest in shade from 11 AM to 4 PM.",
+        "Rest for 5 minutes every hour.",
+        "Carry ORS packets. Avoid tea, coffee, and alcohol.",
+        "Check on elderly people and children often."
+    ];
+
     return (
         <div className="medical-page-container">
             <div className="medical-emergency-buttons-container">
@@ -60,68 +69,135 @@ export default () => {
                 <button id="general-emergency"><i class="fa-solid fa-phone"></i>&nbsp; Call 112</button>
             </div>
 
-            {/* <div className="medical-middle-content-grid"> */}
-            <div className="medical-item-choice-card">
-                <div className="medical-grid-name">
-                    <span>What's the issue</span>
+            <div className="medical-middle-content-grid">
+                <div className="medical-item-choice-card">
+                    <div className="medical-grid-name">
+                        <span>What's the issue</span>
+                    </div>
+                    <div className="medical-choices-tile-container">
+
+                        <button className="medical-choice-tile" onClick={() => setActiveTile("injury")}>
+                            <i class="fa-solid fa-bandage"></i>
+                            <span id="choice-tile-caption">Injury</span>
+                        </button>
+
+                        <button className="medical-choice-tile" onClick={() => setActiveTile("fever")}>
+                            <i class="fa-solid fa-thermometer"></i>
+                            <span id="choice-tile-caption">Fever</span>
+                        </button>
+
+                        <button className="medical-choice-tile" onClick={() => setActiveTile("dizziness")}>
+                            <i class="fa-regular fa-face-dizzy"></i>
+                            <span id="choice-tile-caption">Dizziness</span>
+                        </button>
+
+                        <button className="medical-choice-tile" onClick={() => setActiveTile("stomach")}>
+                            <i class="fa-solid fa-stethoscope"></i>
+                            <span id="choice-tile-caption">Stomach</span>
+                        </button>
+
+                        <button className="medical-choice-tile" onClick={() => setActiveTile("feet")}>
+                            <i class="fa-solid fa-socks"></i>
+                            <span id="choice-tile-caption">Feet</span>
+                        </button>
+
+                        <button className="medical-choice-tile" onClick={() => setActiveTile("not_sure")}>
+                            <i class="fa-regular fa-circle-question"></i>
+                            <span id="choice-tile-caption">Not sure</span>
+                        </button>
+
+                    </div>
                 </div>
-                <div className="medical-choices-tile-container">
 
-                    <button className="medical-choice-tile" onClick={()=> setActiveTile("injury")}>
-                        <i class="fa-solid fa-bandage"></i>
-                        <span id="choice-tile-caption">Injury</span>
-                    </button>
-
-                    <button className="medical-choice-tile" onClick={()=> setActiveTile("fever")}>
-                        <i class="fa-solid fa-thermometer"></i>
-                        <span id="choice-tile-caption">Fever</span>
-                    </button>
-
-                    <button className="medical-choice-tile" onClick={()=> setActiveTile("dizziness")}>
-                        <i class="fa-regular fa-face-dizzy"></i>
-                        <span id="choice-tile-caption">Dizziness</span>
-                    </button>
-
-                    <button className="medical-choice-tile" onClick={()=> setActiveTile("stomach")}>
-                        <i class="fa-solid fa-stethoscope"></i>
-                        <span id="choice-tile-caption">Stomach</span>
-                    </button>
-
-                    <button className="medical-choice-tile" onClick={()=> setActiveTile("feet")}>
-                        <i class="fa-solid fa-socks"></i>
-                        <span id="choice-tile-caption">Feet</span>
-                    </button>
-
-                    <button className="medical-choice-tile" onClick={()=> setActiveTile("not_sure")}>
-                        <i class="fa-regular fa-circle-question"></i>
-                        <span id="choice-tile-caption">Not sure</span>
-                    </button>
-
+                <div className="medical-choice-card-result">
+                    <p id="choice-result-caption">{context[activeTile].caption}</p>
+                    <div className="steps-list">
+                        <ol>
+                            {context[activeTile].steps.map((stp) => {
+                                return (
+                                    <li>{stp}</li>
+                                );
+                            })}
+                        </ol>
+                    </div>
+                    {/* <p id="result-warning">{context[activeTile].warning}</p> */}
+                    <button id="result-ambulance-108"><i class="fa-solid fa-truck-medical"></i>&nbsp; Call nearest camp</button>
+                    <button id="result-camp-btn"><i className="fa-solid fa-location-dot"></i>&nbsp; Find nearest camp</button>
                 </div>
+
+                <div className="hospital-card-container">
+                    <p id="hosp-ref-cap">Hospital referral</p>
+                    <div className="hosp-ref-cont">
+                        <div id="icon"><i class="fa-regular fa-hospital"></i></div>
+                        <span id="text">
+                            <p id="hosp-cap-1">Nearest hospital</p>
+                            <p id="hosp-cap-2">Emergency care &bull; 24 hours</p>
+                        </span>
+                        <div id="dir-btn"><i class="fa-solid fa-route"></i></div>
+                    </div>
+                </div>
+
+                <details className="heat-hydration-card" open>
+                    <summary className="heat-card-header">
+                        <div className="heat-header-icon">
+                            <i className="fa-solid fa-droplet"></i>
+                        </div>
+
+                        <div className="heat-header-text">
+                            <h3>Heat and hydration</h3>
+                            <p>6 tips for the walk</p>
+                        </div>
+
+                        <div className="heat-toggle-btn">
+                            <i className="fa-solid fa-chevron-up"></i>
+                        </div>
+                    </summary>
+
+                    <div className="heat-card-content">
+                        <ol className="heat-steps-list">
+                            {steps.map((step, index) => (
+                                <li key={index}>{step}</li>
+                            ))}
+                        </ol>
+
+                        <div className="heat-warning-container">
+                            <div className="heat-warning-heading">
+                                <i className="fa-solid fa-triangle-exclamation"></i>
+                                <strong>Warning signs</strong>
+                            </div>
+                            <div className="heat-warning-item">
+                                <i className="fa-solid fa-droplet"></i>
+                                <p>
+                                    <strong>Dehydration:</strong> dark urine,
+                                    dry mouth. Sip ORS.
+                                </p>
+                            </div>
+                            <div className="heat-warning-item">
+                                <i className="fa-solid fa-temperature-high"></i>
+                                <p>
+                                    <strong>Heat exhaustion:</strong> heavy sweating,
+                                    headache. Move to shade.
+                                </p>
+                            </div>
+                            <div className="heat-stroke-alert">
+                                <i className="fa-solid fa-truck-medical"></i>
+                                <p>
+                                    <strong>Heat stroke:</strong> confusion or fainting.
+                                    Call 108 now.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="heat-card-footer">
+                        <span>Approved by medical team</span>
+                    </div>
+                </details>
             </div>
 
-            <div className="medical-choice-card-result">
-                <p>{context[activeTile].caption}</p>
-                <div>
-                    <ol>
-                        {context[activeTile].steps.map((stp) =>{
-                            return (
-                                <li>{stp}</li>
-                            );
-                        })}
-                    </ol>
-                </div>
-                <p>{context[activeTile].warning}</p>
-                <div></div>
-                <div></div>
-            </div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            {/* </div> */}
-
-            <div></div>
+            <p id="decleration-text">
+                This app gives first-aid steps and directions. It dose not replace medical advice.
+            </p>
         </div>
     )
 }
