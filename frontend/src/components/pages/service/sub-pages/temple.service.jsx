@@ -147,7 +147,6 @@ export default () => {
                     </div>
                 </div>
             </div>
-            <br />
         </div>
     )
 }

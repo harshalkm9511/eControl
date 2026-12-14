@@ -38,13 +38,12 @@ export default () => {
         }
     }
 
-    return (
+    return(
         <div className="container-services-page">
             <NavigationTabs activePage={setActivePage} />
             <div className="service-page-contents">
                 {page()}
             </div>
-
         </div>
     );
 }

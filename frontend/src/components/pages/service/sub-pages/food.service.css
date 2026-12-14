@@ -1,17 +1,128 @@
 .food-page-container {
-    /* border: 2px solid black; */
-    width: 60%;
-    height: 65vh;
-    justify-items: center;
-    margin: 0 auto;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    overflow-y: scroll;
 }
 
-@media screen and (min-width: 1024px) {
+.food-provider-filters {
+    height: 7%;
+    width: 95%;
+    padding: 7px 0;
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.food-provider-filters button {
+    border: 1px solid rgba(0, 128, 0, 0.511);
+    border-radius: 13px;
+    padding: 0px 10px;
+    font-size: 0.7rem;
+    opacity: 0.8;
+    background-color: white;
+}
+
+.food-cards {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.provider-card {
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: white;
+    
+}
+
+.provider-card-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.food-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.food-card-content {
+    display: flex;
+}
+
+#food-card-icon {
+    height: 30px;
+    width: 30px;
+    border: 1px solid green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.7rem;
+    border-radius: 10px;
+    background-color: rgba(42, 181, 42, 0.219);
+}
+
+#food-card-icon i {
+    opacity: 0.7;
+    color: white;
+    -webkit-text-stroke: 1px black;
+}
+
+#food-card-likes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+#food-card-likes i {
+    color: green;
+}
+
+#food-card-likes #likes {
+    color: rgb(146, 100, 15);
+    font-size: 0.7rem;
+}
+
+@media (min-width: 600px) {
     .food-page-container {
-        border: 2px solid black;
-        width: 100vh;
-        height: 55vh;
-        justify-items: center;
-        margin: 0 auto;
+        /* border: 2px solid black; */
+
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        overflow-y: scroll;
+
+    }
+
+    .food-provider-filters {
+        height: 10%;
+    }
+
+    .provider-card {
+        border: 1px solid black;
+        padding: 15px;
+        border-radius: 12px;
+        background-color: white;
+        width: 49%;
+    }
+
+    .food-cards {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        
     }
 }
