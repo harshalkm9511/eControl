@@ -1,17 +1,644 @@
-.police-page-container {
-    border: 2px solid black;
-    width: 60%;
-    height: 65vh;
-    justify-items: center;
+.police-service {
+    --brand: #0F6E56;
+    --brand-dark: #0B5443;
+    --mint: #E1F5EE;
+    --bg: #F5FBF8;
+    --card: #FFFFFF;
+    --ink: #173404;
+    --muted: #55695F;
+    --line: #DCEDE6;
+    --gray: #E9EEEC;
+    --warm: #FAEEDA;
+    --warm-ink: #854F0B;
+    --bad: #A32D2D;
+
+    display: grid;
+    gap: 10px;
+    padding: 20px 16px 28px;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.4;
+    overflow-y: scroll;
+    height: 100%;
+    width: 95%;
     margin: 0 auto;
+    background-color: transparent;
 }
 
-@media screen and (min-width: 1024px) {
-    .police-page-container {
-        border: 2px solid black;
-        width: 100vh;
-        height: 55vh;
-        justify-items: center;
-        margin: 0 auto;
+.police-service *,
+.police-service *::before,
+.police-service *::after {
+    box-sizing: border-box;
+}
+
+.police-service button,
+.police-service input,
+.police-service select,
+.police-service textarea {
+    font: inherit;
+    color: inherit;
+}
+
+.police-service :focus-visible {
+    outline: 3px solid var(--warm-ink);
+    outline-offset: 2px;
+}
+
+/* Intro */
+.police-intro h2 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+
+.police-intro p {
+    font-size: 15px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+/* Sections */
+.police-section {
+    display: grid;
+    gap: 10px;
+}
+
+.police-section h3 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+}
+
+.police-list {
+    display: grid;
+    gap: 10px;
+}
+
+/* Icon chip */
+.police-chip {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: var(--mint);
+    color: var(--brand);
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.police-chip.warm {
+    background: var(--warm);
+    color: var(--warm-ink);
+}
+
+/* Emergency call */
+.police-sos {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    border-radius: 20px;
+    background: var(--brand);
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 10px 22px rgba(11, 84, 67, 0.22);
+}
+
+.police-sos-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.16);
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.police-sos-text strong {
+    display: block;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.police-sos-text small {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.police-sos-arrow {
+    margin-left: auto;
+    opacity: 0.9;
+}
+
+/* Report tiles */
+.police-tiles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.police-tile {
+    display: grid;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--card);
+    text-align: left;
+    cursor: pointer;
+}
+
+.police-tile strong {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Full-width rows */
+.police-row-btn,
+.police-line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 64px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--card);
+    color: var(--ink);
+    text-decoration: none;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.police-row-btn strong,
+.police-line strong {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.police-row-btn strong {
+    flex: 1;
+}
+
+.police-chev {
+    color: var(--muted);
+}
+
+.police-text {
+    flex: 1;
+    min-width: 0;
+    display: grid;
+}
+
+.police-text small {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.police-num {
+    margin-left: auto;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--brand);
+}
+
+/* Expandable cards */
+.police-card {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--card);
+    overflow: hidden;
+}
+
+.police-card[open] {
+    border-color: var(--brand);
+}
+
+.police-card-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 64px;
+    padding: 0 16px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.police-card-summary::-webkit-details-marker {
+    display: none;
+}
+
+.police-chevron {
+    color: var(--muted);
+    transition: transform 0.2s ease;
+}
+
+.police-card[open] .police-chevron {
+    transform: rotate(180deg);
+}
+
+.police-tag {
+    margin-left: auto;
+    margin-right: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 99px;
+    background: var(--warm);
+    color: var(--warm-ink);
+    white-space: nowrap;
+}
+
+.police-card-body {
+    display: grid;
+    gap: 12px;
+    padding: 0 16px 16px 72px;
+    font-size: 15px;
+}
+
+.police-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.police-call,
+.police-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 52px;
+    border-radius: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.police-call {
+    background: var(--brand);
+    color: #fff;
+}
+
+.police-link {
+    border: 1.5px solid var(--brand);
+    color: var(--brand);
+}
+
+.police-hide {
+    justify-self: start;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--brand);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Report flow */
+.police-flow {
+    display: grid;
+    gap: 16px;
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--card);
+}
+
+.police-flow-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.police-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--brand);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.police-step-count {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.police-progress {
+    height: 6px;
+    border-radius: 99px;
+    background: var(--gray);
+    overflow: hidden;
+}
+
+.police-progress span {
+    display: block;
+    height: 100%;
+    border-radius: 99px;
+    background: var(--brand);
+    transition: width 0.3s ease;
+}
+
+.police-flow h4 {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.police-step-title {
+    margin-top: -10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.police-field {
+    display: grid;
+    gap: 6px;
+}
+
+.police-field label {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.police-optional {
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.police-field input,
+.police-field select,
+.police-field textarea {
+    width: 100%;
+    min-height: 54px;
+    padding: 12px 16px;
+    border: 1.5px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+    font-size: 16px;
+}
+
+.police-field textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.police-field input::placeholder,
+.police-field textarea::placeholder {
+    color: #7F9A8E;
+}
+
+.police-field input:focus,
+.police-field select:focus,
+.police-field textarea:focus {
+    outline: none;
+    border-color: var(--brand);
+    box-shadow: 0 0 0 4px rgba(15, 110, 86, 0.15);
+}
+
+.police-error {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--bad);
+}
+
+.police-primary {
+    width: 100%;
+    min-height: 54px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--brand);
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(15, 110, 86, 0.22);
+}
+
+.police-secondary {
+    min-height: 54px;
+    padding: 0 18px;
+    border: 1.5px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+    color: var(--brand);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Success state */
+.police-done {
+    display: grid;
+    justify-items: center;
+    gap: 14px;
+    padding: 22px 18px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    background: var(--card);
+    text-align: center;
+}
+
+.police-done h4 {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.police-done>p {
+    color: var(--muted);
+}
+
+.police-done-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--brand);
+    color: #fff;
+    font-size: 26px;
+}
+
+.police-reference {
+    display: grid;
+    gap: 4px;
+    justify-items: center;
+    width: 100%;
+    padding: 14px;
+    border: 1.5px dashed var(--brand);
+    border-radius: 16px;
+    background: var(--mint);
+}
+
+.police-reference span {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.police-reference strong {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: var(--brand-dark);
+}
+
+.police-done .police-primary {
+    margin-top: 4px;
+}
+
+/* Status timeline */
+.police-steps {
+    list-style: none;
+    display: grid;
+    gap: 16px;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    text-align: left;
+}
+
+.police-steps li {
+    position: relative;
+    padding-left: 30px;
+    font-size: 15px;
+    color: var(--muted);
+}
+
+.police-steps li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--line);
+}
+
+.police-steps li::after {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 20px;
+    bottom: -16px;
+    width: 2px;
+    background: var(--line);
+}
+
+.police-steps li:last-child::after {
+    display: none;
+}
+
+.police-steps li.done,
+.police-steps li.now {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.police-steps li.done::before {
+    background: var(--brand);
+    border-color: var(--brand);
+}
+
+.police-steps li.done::after {
+    background: var(--brand);
+}
+
+.police-steps li.now::before {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 4px rgba(15, 110, 86, 0.18);
+}
+
+/* Check a report */
+.police-search {
+    display: flex;
+    gap: 10px;
+}
+
+.police-search input {
+    flex: 1;
+    min-width: 0;
+    min-height: 54px;
+    padding: 0 16px;
+    border: 1.5px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+    font-size: 16px;
+}
+
+.police-search input:focus {
+    outline: none;
+    border-color: var(--brand);
+    box-shadow: 0 0 0 4px rgba(15, 110, 86, 0.15);
+}
+
+.police-search button {
+    min-height: 54px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--brand);
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.police-empty {
+    padding: 14px 16px;
+    border: 1px dashed var(--line);
+    border-radius: 14px;
+    background: var(--card);
+    color: var(--muted);
+}
+
+.police-status {
+    display: grid;
+    gap: 12px;
+    padding: 16px;
+    border-radius: 18px;
+    background: var(--mint);
+}
+
+.police-status-key {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: var(--brand-dark);
+}
+
+.police-status-meta {
+    margin-top: -8px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* Wider screens */
+@media (min-width: 600px) {
+    .police-tiles {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .police-service * {
+        transition: none !important;
     }
 }

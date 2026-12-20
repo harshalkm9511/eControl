@@ -96,9 +96,7 @@
     border-color: #13765E;
 }
 
-/* =========================================
-   PILGRIM COUNTER
-========================================= */
+/* PILGRIM COUNTER */
 
 .pilgrim-counter {
     height: 44px;
@@ -138,9 +136,7 @@
     font-weight: 700;
 }
 
-/* =========================================
-   SEARCH BUTTON
-========================================= */
+/*  SEARCH BUTTON */
 
 .vehicle-search-button {
     width: 100%;
@@ -158,9 +154,7 @@
     cursor: pointer;
 }
 
-/* =========================================
-   RESULTS HEADING
-========================================= */
+/*  RESULTS HEADING */
 
 .vehicle-results-heading {
     grid-column: 1 / -1;
@@ -169,9 +163,7 @@
     color: #60736B;
 }
 
-/* =========================================
-   VEHICLE LIST GRID
-========================================= */
+/*  VEHICLE LIST GRID */
 
 .vehicle-list-container {
     grid-column: 1 / -1;
@@ -186,9 +178,7 @@
     align-items: start;
 }
 
-/* =========================================
-   VEHICLE CARD
-========================================= */
+/*  VEHICLE CARD */
 
 .vehicle-card {
     width: 100%;
@@ -304,9 +294,7 @@
     color: #4E6144;
 }
 
-/* =========================================
-   LIKES
-========================================= */
+/*  LIKES */
 
 .vehicle-like-button {
     flex-shrink: 0;
@@ -324,9 +312,7 @@
     color: #D94C62;
 }
 
-/* =========================================
-   VEHICLE SUMMARY
-========================================= */
+/*  VEHICLE SUMMARY */
 
 .vehicle-summary {
     display: grid;
@@ -358,9 +344,7 @@
     overflow-wrap: anywhere;
 }
 
-/* =========================================
-   CARD ACTIONS
-========================================= */
+/*  CARD ACTIONS */
 
 .vehicle-card-actions {
     display: flex;
@@ -401,9 +385,7 @@
     font-size: 13px;
 }
 
-/* =========================================
-   EXPANDED CONTENT
-========================================= */
+/*  EXPANDED CONTENT */
 
 .vehicle-expanded-content {
     display: flex;
@@ -431,9 +413,7 @@
     color: #34452D;
 }
 
-/* =========================================
-   PHOTOS
-========================================= */
+/*  PHOTOS */
 
 .vehicle-photos-container {
     display: grid;
@@ -470,9 +450,7 @@
     background: linear-gradient(135deg, #D8EAF0, #B6D6E0);
 }
 
-/* =========================================
-   SEAT PROGRESS
-========================================= */
+/*  SEAT PROGRESS */
 
 .seat-progress-track {
     width: 100%;
@@ -501,9 +479,7 @@
     color: #61716A;
 }
 
-/* =========================================
-   DRIVER INFORMATION
-========================================= */
+/*  DRIVER INFORMATION */
 
 .vehicle-info-list {
     display: grid;
@@ -523,9 +499,7 @@
     overflow-wrap: anywhere;
 }
 
-/* =========================================
-   FACILITIES
-========================================= */
+/*  FACILITIES */
 
 .vehicle-facilities {
     display: flex;
@@ -545,9 +519,7 @@
     font-size: 11px;
 }
 
-/* =========================================
-   PAYMENT
-========================================= */
+/*  PAYMENT */
 
 .vehicle-payment-info {
     padding: 10px;
@@ -557,9 +529,7 @@
     font-size: 12px !important;
 }
 
-/* =========================================
-   EXPANDED ACTIONS
-========================================= */
+/*  EXPANDED ACTIONS */
 
 .vehicle-expanded-actions {
     display: flex;
@@ -602,9 +572,7 @@
     cursor: pointer;
 }
 
-/* =========================================
-   TABLET AND DESKTOP
-========================================= */
+/*  TABLET AND DESKTOP */
 
 @media (min-width: 768px) {
 
@@ -662,9 +630,7 @@
 
 }
 
-/* =========================================
-   MOBILE
-========================================= */
+/*  MOBILE */
 
 @media (max-width: 767px) {
 
