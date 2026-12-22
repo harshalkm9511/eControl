@@ -8,7 +8,7 @@
     justify-content: center;
     align-items: center;
     gap: 30px;
-    padding-top: 10px;
+    
 }
 
 .pop-up-container {
@@ -195,6 +195,7 @@
 @media screen and (min-width: 1024px) {
 
     .home-container {
+        height: 100%;
         width: 100%;
         max-width: 1200px;
         margin: 0 auto 60px auto;

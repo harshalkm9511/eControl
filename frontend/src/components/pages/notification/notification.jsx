@@ -1,4 +1,5 @@
 import "./notification.css"
+import { topNavbar as HeaderNav } from "../../layout/warkari_layout";
 
 const notification = [
     { label: "Remainder", content: "Live darshan  will start at 10.00AM", date: "10:00 - April 24", icon: "fa-regular fa-bell notifications" },
@@ -17,6 +18,7 @@ export default () => {
 
     return (
         <div className="notification-container scroll-container">
+            <HeaderNav/>
             {notification.map((ntf) => {
                 return (
                     <div className="notification">

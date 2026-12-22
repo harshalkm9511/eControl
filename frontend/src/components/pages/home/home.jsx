@@ -1,4 +1,5 @@
 import "./home.css"
+import { topNavbar as HeaderNav } from "../../layout/warkari_layout";
 
 export default () => {
     let schedules = [
@@ -15,6 +16,7 @@ export default () => {
     let count = 0;
     return (
         <div className="home-container">
+            <HeaderNav/>
             <div className="pop-up-container">
                 <div className="popup-icon">
                     <i class="fa-solid fa-bullhorn"></i>
