@@ -13,6 +13,14 @@ export default () => {
         }
     ]
     let count = 0;
+
+    let quickNavs = [
+        { caption: "Booking", cardClass: "booking", icon: "fa-solid fa-ticket" },
+        { caption: "Donate", cardClass: "donation", icon: "fa-solid fa-hand-holding-dollar" },
+        { caption: "Get Direction", cardClass: "direction", icon: "fa-solid fa-route btn" },
+        { caption: "Lost & Found", cardClass: "lostFound", icon: "fa-solid fa-person-circle-xmark" }
+    ]
+
     return (
         <div className="home-container">
             <div className="pop-up-container">
@@ -39,34 +47,16 @@ export default () => {
             </div>
 
             <div className="booking-donation-direction-lostfound">
-                <div className="booking">
-                    <span id="quick-nav">
-                        <i class="fa-solid fa-ticket"></i>
-                    </span>
-                    <span id="quick-nav-text">Booking</span>
-                </div>
-
-                <div className="donation">
-                    <span id="quick-nav">
-                        <i class="fa-solid fa-hand-holding-dollar"></i>
-                    </span>
-                    <span id="quick-nav-text">Donate</span>
-                </div>
-
-                <div className="direction">
-                    <span id="quick-nav">
-                        <i class="fa-solid fa-route btn "></i>
-                    </span>
-                    <span id="quick-nav-text">Get Direction</span>
-                </div>
-
-                <div className="lostFound">
-                    <span id="quick-nav">
-                        <i class="fa-solid fa-person-circle-xmark"></i>
-                    </span>
-                    <span id="quick-nav-text">Lost & Found</span>
-                </div>
+                {quickNavs.map((nv) => {
+                    <div className={nv.cardClass}>
+                        <span id="quick-nav">
+                            <i class={nv.icon}></i>
+                        </span>
+                        <span id="quick-nav-text">{nv.caption}</span>
+                    </div>
+                })}
             </div>
+
             {/* <p>Comming up</p> */}
             <div className="upcomming-schedule-container">
                 <p id="comming-up">Coming up</p>
@@ -76,12 +66,11 @@ export default () => {
                         return (
                             <>
                                 <span className="content-row">
-                                    {/* <div style={{ "height": "10px", "width": "10px", "backgroundColor": `${sch.color}`, "borderRadius":"50%" }}></div> */}
                                     <div>&bull;&nbsp;&nbsp;{sch.content}</div>
                                     <div> {sch.time}</div>
                                 </span>
                                 {count < schedules.length ? <hr></hr> : null}
-                                {window.innerWidth > 700 && count < schedules.length  ? <div className="connect-line"></div> : null}
+                                {window.innerWidth > 700 && count < schedules.length ? <div className="connect-line"></div> : null}
                             </>
                         )
                     })}
