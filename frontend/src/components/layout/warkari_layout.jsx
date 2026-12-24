@@ -52,9 +52,7 @@ function layout() {
             {/* {topNavbar()} */}
 
             <div className="tabs" id={currPath === "/" || currPath === "/signin" ? "auth_page" : null}>
-                <div className="main-content">
                     <Outlet />
-                </div>
             </div>
 
             {currPath != "/" || currPath != "/signin"

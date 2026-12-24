@@ -41,7 +41,7 @@ export default () => {
             </div>
 
             <div className="booking-donation-direction-lostfound">
-                <div className="booking">
+                <div className="bookingg">
                     <span id="quick-nav">
                         <i class="fa-solid fa-ticket"></i>
                     </span>
@@ -78,7 +78,6 @@ export default () => {
                         return (
                             <>
                                 <span className="content-row">
-                                    {/* <div style={{ "height": "10px", "width": "10px", "backgroundColor": `${sch.color}`, "borderRadius":"50%" }}></div> */}
                                     <div>&bull;&nbsp;&nbsp;{sch.content}</div>
                                     <div> {sch.time}</div>
                                 </span>
