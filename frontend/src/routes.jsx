@@ -6,7 +6,7 @@ import Services from "./components/pages/service/services.jsx"
 import Emergency from "./components/pages/emergency/emergency.jsx"
 import Map from "./components/pages/map/map.jsx"
 import Notification from "./components/pages/notification/notification.jsx"
-import Layout from "./components/layout/warkari_layout.jsx"
+import { layout as Layout } from "./components/layout/warkari_layout.jsx"
 
 import TempleService from "./components/pages/service/sub-pages/temple.service.jsx"
 import MedicalService from "./components/pages/service/./sub-pages/medical.service"
@@ -28,17 +28,15 @@ export default () => {
 
                 <Route path="/warkari" element={<Layout />} >
                     <Route path="/warkari" element={<Home />} ></Route>
-
-                    <Route path="/warkari/services" element={<Services />} >
-                        {/* <Route path="temple" element={<TempleService />}></Route>
+                    <Route path="temple" element={<TempleService />}></Route>
                         <Route path="medical" element={<MedicalService />}></Route>
                         <Route path="food" element={<FoodService />}></Route>
                         <Route path="police" element={<PoliceService />}></Route>
                         <Route path="sanitation" element={<SanitationService />}></Route>
                         <Route path="stay" element={<StayService />}></Route>
                         <Route path="water" element={<WaterService />}></Route>
-                        <Route path="travel" element={<TravelService />}></Route> */}
-                    </Route>
+                        <Route path="travel" element={<TravelService />}></Route>
+                    <Route path="/warkari/services" element={<Services />} > </Route>
 
                     <Route path="/warkari/emergency" element={<Emergency />} ></Route>
                     <Route path="/warkari/map" element={<Map />} ></Route>

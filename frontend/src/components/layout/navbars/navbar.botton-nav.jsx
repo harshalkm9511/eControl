@@ -1,5 +1,6 @@
 import "../warkari.css"
 import { NavLink } from "react-router"
+import { useState, useEffect } from "react"
 
 const items = [
     { to: "/warkari", icon: "fa-regular fa-house home", label: "Home", id: "home", end: true },
@@ -10,23 +11,55 @@ const items = [
 ]
 
 export default () => {
+    const [width, setWidth] = useState(window.innerWidth);
+
+    useEffect(() => {
+        const handleResize = () => {
+            setWidth(window.innerWidth);
+        };
+
+        window.addEventListener("resize", handleResize);
+
+        return () => window.removeEventListener("resize", handleResize);
+    }, []);
+
     return (
         <div className="bottom-navbar">
             <div className="navbar-icons">
                 {items.map((items) => {
-                    return (
-                        <NavLink
-                            key={items.to}
-                            to={items.to}
-                            end={items.end}
-                             className={({ isActive }) => `navbar-item${isActive ? " active" : ""}`}
-                        >
-                            <span className="icn-label">
-                                <i className={items.icon}></i><br />
-                                <label htmlFor={items.id}>{items.label}</label>
-                            </span>
-                        </NavLink>
-                    )
+                    if (width >= 1000) {
+                        if (items.to === "/warkari/services") {
+                            return null;
+                        } else {
+                            return (
+                                <NavLink
+                                    key={items.to}
+                                    to={items.to}
+                                    end={items.end}
+                                    className={({ isActive }) => `navbar-item${isActive ? " active" : ""}`}
+                                >
+                                    <span className="icn-label">
+                                        <i className={items.icon}></i><br />
+                                        <label htmlFor={items.id}>{items.label}</label>
+                                    </span>
+                                </NavLink>
+                            )
+                        }
+                    } else {
+                        return (
+                            <NavLink
+                                key={items.to}
+                                to={items.to}
+                                end={items.end}
+                                className={({ isActive }) => `navbar-item${isActive ? " active" : ""}`}
+                            >
+                                <span className="icn-label">
+                                    <i className={items.icon}></i><br />
+                                    <label htmlFor={items.id}>{items.label}</label>
+                                </span>
+                            </NavLink>
+                        )
+                    }
                 })}
             </div>
         </div>

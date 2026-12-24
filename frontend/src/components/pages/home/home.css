@@ -1,14 +1,15 @@
-.main-content{
-    padding-top: 20px;
-}
 .home-container {
-    margin-bottom: 80px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 30px;
-    padding-top: 10px;
+    gap: 25px;
+    padding: 10px 5px 0 5px;
+}
+
+.top-navbar {
+    height: 30px;
 }
 
 .pop-up-container {
@@ -41,8 +42,7 @@
     height: 200px;
     border-radius: 20px;
     width: 95%;
-    /* background: linear-gradient(to bottom, rgba(50, 125, 61, 0.934), rgba(0, 0, 0, 0.833)); */
-    background-image: url("./vitthal\ rakhumai.jpg");
+    background-image: url("./vitthal rakhumai.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -138,7 +138,7 @@
     opacity: 0.7;
 }
 
-.booking-donation-direction-lostfound .booking,
+.booking-donation-direction-lostfound .bookingg,
 .direction,
 .donation,
 .lostFound {
@@ -186,93 +186,253 @@
 
 
 .home-container p {
-    /* border: 1px solid black; */
     box-shadow: none;
 }
 
+/*  DESKTOP UI - 1024px AND ABOVE */
 
-/* Desktop */
 @media screen and (min-width: 1024px) {
-
     .home-container {
         width: 100%;
-        max-width: 1200px;
-        margin: 0 auto 60px auto;
-        gap: 35px;
+        height: 100%;
+        min-height: 100%;
+        box-sizing: border-box;
+        padding: 20px 38px;
+
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+        grid-template-rows: 50px 55px repeat(4, minmax(82px, auto));
+        column-gap: 26px;
+        row-gap: 17px;
+        align-items: stretch;
     }
 
-    .pop-up-container,
-    .live-video-container,
-    .booking-donation-direction-lostfound,
-    .upcomming-schedule-container {
-        width: 85%;
+    .top-navbar {
+        grid-column: 1 / 3;
+        grid-row: 1;
+        width: 100%;
+    }
+
+    .pop-up-container {
+        grid-column: 2;
+        grid-row: 2;
+
+        width: 100%;
+        height: 100%;
+
+        border-radius: 14px;
+        border-left: 5px solid #E9A323;
+
+        background-color: #FFFDF7;
+
+        border-top: 1px solid #F4E8C8;
+        border-right: 1px solid #F4E8C8;
+        border-bottom: 1px solid #F4E8C8;
+
+        box-shadow: 0 3px 12px rgba(39, 65, 49, 0.04);
+    }
+
+    .pop-up-container p {
+        font-size: 16px;
+        color: #76633D;
+        text-shadow: none;
     }
 
     .live-video-container {
-        height: 90%;
-    }
-    .pop-up-container{
-        height: 50px;
-        border-radius: 15px;
-        border-left: 4px solid rgb(239, 157, 6);
-    }
-    .pop-up-container p {
-        font-size: 20px;
+        grid-column: 1;
+        grid-row: 2 / 5;
+
+        width: 100%;
+        height: 100%;
+
+        border-radius: 19px;
+        overflow: hidden;
+
+        background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.08) 40%, rgba(0, 0, 0, 0.72)), url("./vitthal rakhumai.jpg");
+        background-size: cover;
+        background-position: center;
+
+        box-shadow: 0 5px 16px rgba(0, 0, 0, 0.12);
     }
 
     .live-video-container .live-video-upper-part {
-        margin: 20px 25px 50px;
+        margin: 20px 22px;
+    }
+
+    #live-video {
+        background-color: #E89B20;
+        font-weight: 700;
+    }
+
+    #crowd-status {
+        background-color: rgba(0, 0, 0, 0.45);
+        backdrop-filter: blur(5px);
     }
 
     .live-video-container .live-video-lower-part {
-        margin: 0 25px 0px;
+        margin: 0 22px 20px;
     }
 
     #live-darshan {
         font-size: 32px;
     }
 
+    .booking-donation-direction-lostfound {
+        display: contents;
+    }
+
+    .bookingg {
+        grid-column: 2;
+        grid-row: 3;
+    }
+
+    .donation {
+        grid-column: 2;
+        grid-row: 4;
+    }
+
+    .direction {
+        grid-column: 2;
+        grid-row: 5;
+    }
+
+    .lostFound {
+        grid-column: 2;
+        grid-row: 6;
+    }
+
+    .bookingg,
+    .donation,
+    .direction,
+    .lostFound {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        box-sizing: border-box;
+        padding: 12px 18px;
+        background-color: #FFFFFF;
+        border: 1px solid #E3ECE6;
+        border-radius: 15px;
+        box-shadow: 0 3px 10px rgba(36, 71, 52, 0.045);
+        transition: all 0.22s ease;
+        cursor: pointer;
+
+        display: flex;
+        flex-direction: row !important;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 15px;
+    }
+
     #quick-nav {
-        height: 70px;
-        width: 70px;
-        font-size: 30px;
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        margin: 0;
+        border: none;
+        border-radius: 12px;
+        background-color: #F2F7F1;
+        font-size: 21px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #quick-nav i {
+        color: #D19A29;
+        -webkit-text-stroke: 1px #D19A29;
     }
 
     #quick-nav-text {
         font-size: 15px;
+        font-weight: 650;
+        color: #35473B;
+        opacity: 1;
+        text-align: left;
+    }
+
+    .bookingg:hover,
+    .donation:hover,
+    .direction:hover,
+    .lostFound:hover {
+        transform: translateY(-3px);
+        border-color: #B9D8C2;
+        box-shadow: 0 7px 18px rgba(36, 71, 52, 0.09);
+    }
+
+    .upcomming-schedule-container {
+        grid-column: 1;
+        grid-row: 5 / 7;
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+    }
+
+    .upcomming-schedule-container p {
+        margin: 0 0 14px;
+        font-size: 22px;
+        font-weight: 700;
+        color: #344A3B;
+        opacity: 1;
+        text-shadow: none;
     }
 
     .upcomming-schedule-content {
-        padding: 0px;
-        display: flex;
-        border: none;
-        background-color:transparent;
-        justify-content: center;
-        align-items: center;
-        margin-bottom: 20px;
-    }
-
-    #comming-up {
-        margin: 0px auto 10px auto;
+        width: 100%;
+        height: calc(100% - 38px);
+        box-sizing: border-box;
+        padding: 20px 22px;
+        background-color: #FFFFFF;
+        border: 1px solid #DCEAE0;
+        border-radius: 17px;
+        box-shadow: 0 3px 12px rgba(36, 71, 52, 0.04);
+        opacity: 1;
     }
 
     .upcomming-schedule-content .content-row {
         display: flex;
-        flex-direction: column;
         justify-content: space-between;
         align-items: center;
-        margin-bottom: 0px;
-        font-size: 15px;
-        gap: 5px;
-        border: 2px solid #9094d3;
-        padding: 5px 15px;
-        border-radius: 15px;
-        background-color: white;
+        margin-bottom: 10px;
+        font-size: 18px;
+        color: #435347;
     }
 
-    .connect-line{
-        height: 0.1em;
-        width: 100%;
-        background-color: #9094d3;
+    .upcomming-schedule-content hr {
+        height: 1px;
+        margin: 12px 0;
+        border: none;
+        background-color: #E8EDE9 !important;
+    }
+}
+
+
+/* SMALL DESKTOP / LAPTOP */
+
+@media screen and (min-width: 1024px) and (max-width: 1250px) {
+    .home-container {
+        padding: 18px 24px;
+        column-gap: 18px;
+        row-gap: 14px;
+    }
+
+    .bookingg,
+    .donation,
+    .direction,
+    .lostFound {
+        padding: 10px 13px;
+        gap: 12px;
+    }
+
+    #quick-nav {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 19px;
+    }
+
+    #quick-nav-text {
+        font-size: 14px;
     }
 }

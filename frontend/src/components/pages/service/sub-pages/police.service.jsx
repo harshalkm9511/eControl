@@ -203,7 +203,7 @@ const STATUS_STEPS = [
 
 /* ---------- Helpers ---------- */
 
-function validateStep(fields, values) {
+function validateStep(fields, values){
     const errors = {};
 
     fields.forEach((field) => {
@@ -218,7 +218,7 @@ function validateStep(fields, values) {
 
         const text = typeof value === "string" ? value.trim() : "";
 
-        if (field.required && !text) {
+        if (field.required && !text){
             errors[field.name] = "Please fill this in.";
         } else if (field.type === "tel" && text && !MOBILE_PATTERN.test(text.replace(/\s|\+91/g, ""))) {
             errors[field.name] = "Enter a 10-digit mobile number.";
@@ -381,7 +381,7 @@ function ReportDone({ reference, kind, onClose }) {
     );
 }
 
-function ReportFlow({ typeKey, onClose }) {
+function ReportFlow({ typeKey, onClose }){
     const type = REPORT_TYPES[typeKey];
     const [step, setStep] = useState(0);
     const [values, setValues] = useState({});
@@ -649,7 +649,7 @@ export default function PoliceService() {
     const [activeType, setActiveType] = useState(null);
     const checkRef = useRef(null);
 
-    const scrollToCheck = () => {
+    const scrollToCheck = () =>{
         checkRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     };
 
@@ -657,16 +657,16 @@ export default function PoliceService() {
         <div className="police-service">
             <header className="police-intro">
                 <h2>Police help</h2>
-                {/* <p>What do you need?</p> */}
             </header>
 
             <EmergencyCall />
 
-            {activeType ? (
-                <ReportFlow key={activeType} typeKey={activeType} onClose={() => setActiveType(null)} />
-            ) : (
-                <ReportTiles onSelect={setActiveType} onCheck={scrollToCheck} />
-            )}
+            {activeType
+                ? (<ReportFlow key={activeType} typeKey={activeType} onClose={() => setActiveType(null)} />)
+                : (
+                    <ReportTiles onSelect={setActiveType} onCheck={scrollToCheck} />
+                )
+            }
 
             <Helplines />
             <PoliceStations />
