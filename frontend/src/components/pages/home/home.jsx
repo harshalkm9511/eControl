@@ -27,7 +27,7 @@ export default () => {
             <HeaderNav />
             <div className="pop-up-container">
                 <div className="popup-icon">
-                    <i class="fa-solid fa-bullhorn"></i>
+                    <i className="fa-solid fa-bullhorn"></i>
                 </div>
                 <p>Crowd high at Gate 3. Use Gate 1.</p>
             </div>
@@ -43,7 +43,7 @@ export default () => {
                         <p>Next aarti &bull; 5:30 AM</p>
                     </div>
                     <div>
-                        <i class="fa-solid fa-arrow-trend-up"></i>
+                        <i className="fa-solid fa-arrow-trend-up"></i>
                     </div>
                 </div>
             </div>
@@ -53,7 +53,7 @@ export default () => {
                     return (
                         <div key={nv.cardClass} className={nv.cardClass}>
                             <span id="quick-nav">
-                                <i class={nv.icon}></i>
+                                <i className={nv.icon}></i>
                             </span>
                             <span id="quick-nav-text">{nv.caption}</span>
                         </div>

@@ -232,7 +232,7 @@ function GetCard({ card }) {
                         </button>
 
                         <div className="food-more-btn">
-                            <span><i class="fa-solid fa-hand-holding-heart"></i> Annadan</span>
+                            <span><i className="fa-solid fa-hand-holding-heart"></i> Annadan</span>
                         </div>
 
                     </div>

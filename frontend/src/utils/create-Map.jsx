@@ -23,7 +23,7 @@ export default () => {
                     <i className="fa-solid fa-layer-group services"></i>
                 </div>
                 <div className="map-compass-filter">
-                    <i class="fa-regular fa-compass"></i>
+                    <i className="fa-regular fa-compass"></i>
                 </div>
                 <div className="map-direction-filter">
                     <i className="fa-solid fa-diamond-turn-right"></i>

@@ -1,0 +1,1 @@
+import templeModels from "./temple.model"

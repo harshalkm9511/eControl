@@ -312,7 +312,7 @@ function GetCard({ card }) {
                 <div className="stay-card-heading">
                     <div className="stay-heading-col1">
                         <div className="stay-card-icon">
-                            <i class="fa-solid fa-hotel"></i>
+                            <i className="fa-solid fa-hotel"></i>
                         </div>
 
                         <span className="stay-card-name">
@@ -339,7 +339,7 @@ function GetCard({ card }) {
                         }
                         {card.gender === "men" && (
                             <div className="stay-provider-tag tag-limited">
-                                <i class="fa-solid fa-user"></i>
+                                <i className="fa-solid fa-user"></i>
                                 <span>Men</span>
                             </div>
                         )}
@@ -409,18 +409,18 @@ function GetCard({ card }) {
                     </div>
 
                     <div className="stay-facilites">
-                        {card.facilities.hotWater && <div className="stay-facility"><i class="fa-solid fa-droplet"></i><span>Hot water</span></div>}
-                        {card.facilities.toilets > 0 && <div className="stay-facility"><i class="fa-solid fa-toilet-paper"></i><span>Toilets {card.facilities.toilets}</span></div>}
-                        {card.facilities.lockers && <div className="stay-facility"><i class="fa-solid fa-lock"></i><span>Lokers</span></div>}
-                        {card.facilities.lift && <div className="stay-facility"><i class="fa-solid fa-cable-car"></i><span>Lift</span></div>}
-                        {card.facilities.wheelchairAccess && <div className="stay-facility"><i class="fa-solid fa-wheelchair"></i><span>Weelchair</span></div>}
-                        {card.facilities.food && <div className="stay-facility"><i class="fa-solid fa-burger"></i><span>Food</span></div>}
-                        {card.facilities.parking && <div className="stay-facility"><i class="fa-solid fa-square-parking"></i><span>Parking</span></div>}
-                        {card.facilities.laundry && <div className="stay-facility"><i class="fa-solid fa-jug-detergent"></i><span>laundry</span></div>}
-                        {card.facilities.wifi && <div className="stay-facility"><i class="fa-solid fa-wifi"></i><span>WiFi</span></div>}
-                        {card.facilities.ac && <div className="stay-facility"><i class="fa-solid fa-fan"></i><span>AC</span></div>}
-                        {card.facilities.security && <div className="stay-facility"><i class="fa-solid fa-shield-halved"></i><span>Security</span></div>}
-                        {card.facilities.firstAid && <div className="stay-facility"><i class="fa-solid fa-suitcase-medical"></i><span>First-Aid</span></div>}
+                        {card.facilities.hotWater && <div className="stay-facility"><i className="fa-solid fa-droplet"></i><span>Hot water</span></div>}
+                        {card.facilities.toilets > 0 && <div className="stay-facility"><i className="fa-solid fa-toilet-paper"></i><span>Toilets {card.facilities.toilets}</span></div>}
+                        {card.facilities.lockers && <div className="stay-facility"><i className="fa-solid fa-lock"></i><span>Lokers</span></div>}
+                        {card.facilities.lift && <div className="stay-facility"><i className="fa-solid fa-cable-car"></i><span>Lift</span></div>}
+                        {card.facilities.wheelchairAccess && <div className="stay-facility"><i className="fa-solid fa-wheelchair"></i><span>Weelchair</span></div>}
+                        {card.facilities.food && <div className="stay-facility"><i className="fa-solid fa-burger"></i><span>Food</span></div>}
+                        {card.facilities.parking && <div className="stay-facility"><i className="fa-solid fa-square-parking"></i><span>Parking</span></div>}
+                        {card.facilities.laundry && <div className="stay-facility"><i className="fa-solid fa-jug-detergent"></i><span>laundry</span></div>}
+                        {card.facilities.wifi && <div className="stay-facility"><i className="fa-solid fa-wifi"></i><span>WiFi</span></div>}
+                        {card.facilities.ac && <div className="stay-facility"><i className="fa-solid fa-fan"></i><span>AC</span></div>}
+                        {card.facilities.security && <div className="stay-facility"><i className="fa-solid fa-shield-halved"></i><span>Security</span></div>}
+                        {card.facilities.firstAid && <div className="stay-facility"><i className="fa-solid fa-suitcase-medical"></i><span>First-Aid</span></div>}
                     </div>
 
                     <div className="stay-card-load-more">

@@ -65,8 +65,8 @@ export default () => {
     return (
         <div className="medical-page-container">
             <div className="medical-emergency-buttons-container">
-                <button id="ambulance-108"><i class="fa-solid fa-truck-medical"></i>&nbsp; Call 108</button>
-                <button id="general-emergency"><i class="fa-solid fa-phone"></i>&nbsp; Call 112</button>
+                <button id="ambulance-108"><i className="fa-solid fa-truck-medical"></i>&nbsp; Call 108</button>
+                <button id="general-emergency"><i className="fa-solid fa-phone"></i>&nbsp; Call 112</button>
             </div>
 
             <div className="medical-middle-content-grid">
@@ -77,32 +77,32 @@ export default () => {
                     <div className="medical-choices-tile-container">
 
                         <button className="medical-choice-tile" onClick={() => setActiveTile("injury")}>
-                            <i class="fa-solid fa-bandage"></i>
+                            <i className="fa-solid fa-bandage"></i>
                             <span id="choice-tile-caption">Injury</span>
                         </button>
 
                         <button className="medical-choice-tile" onClick={() => setActiveTile("fever")}>
-                            <i class="fa-solid fa-thermometer"></i>
+                            <i className="fa-solid fa-thermometer"></i>
                             <span id="choice-tile-caption">Fever</span>
                         </button>
 
                         <button className="medical-choice-tile" onClick={() => setActiveTile("dizziness")}>
-                            <i class="fa-regular fa-face-dizzy"></i>
+                            <i className="fa-regular fa-face-dizzy"></i>
                             <span id="choice-tile-caption">Dizziness</span>
                         </button>
 
                         <button className="medical-choice-tile" onClick={() => setActiveTile("stomach")}>
-                            <i class="fa-solid fa-stethoscope"></i>
+                            <i className="fa-solid fa-stethoscope"></i>
                             <span id="choice-tile-caption">Stomach</span>
                         </button>
 
                         <button className="medical-choice-tile" onClick={() => setActiveTile("feet")}>
-                            <i class="fa-solid fa-socks"></i>
+                            <i className="fa-solid fa-socks"></i>
                             <span id="choice-tile-caption">Feet</span>
                         </button>
 
                         <button className="medical-choice-tile" onClick={() => setActiveTile("not_sure")}>
-                            <i class="fa-regular fa-circle-question"></i>
+                            <i className="fa-regular fa-circle-question"></i>
                             <span id="choice-tile-caption">Not sure</span>
                         </button>
 
@@ -121,19 +121,19 @@ export default () => {
                         </ol>
                     </div>
                     {/* <p id="result-warning">{context[activeTile].warning}</p> */}
-                    <button id="result-ambulance-108"><i class="fa-solid fa-truck-medical"></i>&nbsp; Call nearest camp</button>
+                    <button id="result-ambulance-108"><i className="fa-solid fa-truck-medical"></i>&nbsp; Call nearest camp</button>
                     <button id="result-camp-btn"><i className="fa-solid fa-location-dot"></i>&nbsp; Find nearest camp</button>
                 </div>
 
                 <div className="hospital-card-container">
                     <p id="hosp-ref-cap">Hospital referral</p>
                     <div className="hosp-ref-cont">
-                        <div id="icon"><i class="fa-regular fa-hospital"></i></div>
+                        <div id="icon"><i className="fa-regular fa-hospital"></i></div>
                         <span id="text">
                             <p id="hosp-cap-1">Nearest hospital</p>
                             <p id="hosp-cap-2">Emergency care &bull; 24 hours</p>
                         </span>
-                        <div id="dir-btn"><i class="fa-solid fa-route"></i></div>
+                        <div id="dir-btn"><i className="fa-solid fa-route"></i></div>
                     </div>
                 </div>
 

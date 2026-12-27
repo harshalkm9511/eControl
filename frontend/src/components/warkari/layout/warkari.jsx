@@ -13,7 +13,7 @@
                         <p>Good morning</p>
                     </div>
                     <div className="profile">
-                        <i class="fa-regular fa-circle-user"></i>
+                        <i className="fa-regular fa-circle-user"></i>
                     </div>
                 </div>
 

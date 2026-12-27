@@ -34,7 +34,7 @@ export default () => {
                     <option value="notSure">Not Sure</option>
                 </select>
                 <button>
-                    <i class="fa-solid fa-phone-volume"></i>
+                    <i className="fa-solid fa-phone-volume"></i>
                     Call ({emgType})
                 </button>
             </div>
