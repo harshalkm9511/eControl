@@ -17,7 +17,12 @@ const userSchema = new mongoose.Schema({
         type:String,
         required:true
     },
-    service_role:["police", "temple", "medical", "water", "food", "sanitation", "accomudation", "volunteer", "warkari"]
+    service_role:["police", "temple", "medical", "water", "food", "sanitation", "accomudation", "volunteer", "warkari"],
+    tempId:{
+        type:mongoose.Schema.Types.ObjectId,
+        required:true,
+        enum:["6b306c9b47cbac5c5cb2b9de"]
+    }
 });
 
 const User = mongoose.model("User", userSchema);

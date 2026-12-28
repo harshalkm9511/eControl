@@ -3,9 +3,9 @@ import { StrictMode } from "react";
 
 export default () => {
     return (
-        <StrictMode>
-            <Routers />
-        </StrictMode>
+        // <StrictMode>
+        <Routers />
+        // </StrictMode>
 
 
     );

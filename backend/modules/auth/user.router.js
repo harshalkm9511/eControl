@@ -21,16 +21,21 @@ authRouter.post("/signup", validateSignup, validateRequest, async (req, res) => 
     });
 
     const token = jwt.sign(
-        { email, service_role },
+        { email: user.email, role: user.service_role, id: user.id, tempId: user.tempId },
         process.env.SECRET_KEY,
         { expiresIn: "7d" }
     );
 
+    res.cookie("token", token, {
+        maxAge: 7 * 24 * 60 * 60 * 1000,
+        httpOnly: true,
+        secure: false
+    });
+
     res.status(200).json({
         message: "signup success",
-        token,
-        name:user.name,
-        role:user.service_role[0]
+        name: user.name,
+        role: user.service_role[0]
     });
 });
 
@@ -45,16 +50,42 @@ authRouter.post("/signin", validateSignin, validateRequest, async (req, res) => 
     }
 
     const token = jwt.sign(
-        { email: email, role: user.service_role },
+        { email: user.email, role: user.service_role, id: user.id, tempId: user.tempId },
         process.env.SECRET_KEY,
         { expiresIn: "7d" }
     );
+
+    res.cookie("token", token, {
+        maxAge: 7 * 24 * 60 * 60 * 1000,
+        httpOnly: true,
+        secure: false
+    });
+
     res.status(200).json({
         message: "login success",
-        token,
-        name:user.name,
-        role:user.service_role[0]
+        name: user.name,
+        tempId: user.tempId,
+        role: user.service_role[0]
     });
 });
+
+authRouter.get("/authMe", async (req, res) => {
+    const token = req.cookies.token;
+    const decoded = jwt.verify(token, process.env.SECRET_KEY);
+    const userId = decoded.id;
+
+    const user = await User.findById(userId);
+
+    if (!user) {
+        // throw an error
+    }
+
+    res.status(200).json({
+        message: "Authentication success",
+        name: user.name,
+        tempId: user.tempId,
+        role: user.service_role[0]
+    });
+})
 
 module.exports = authRouter;
