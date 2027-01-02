@@ -16,6 +16,11 @@ import SanitationService from "./components/pages/service/./sub-pages/sanitation
 import StayService from "./components/pages/service/./sub-pages/stay.service"
 import WaterService from "./components/pages/service/./sub-pages/water.service"
 import TravelService from "./components/pages/service/./sub-pages/travel.service"
+import HomePage from "./components/pages/home/home.main-content.jsx"
+import DonationPage from "./components/pages/home/home.donation.jsx"
+import LiveVideo from "./components/pages/home/home.liveVideo.jsx"
+import BookingPage from "./components/pages/home/home.booking.jsx"
+import LostFoundPage from "./components/pages/home/home.lost_found.jsx"
 
 export default () => {
     return (
@@ -27,17 +32,24 @@ export default () => {
                 </Route>
 
                 <Route path="/warkari" element={<Layout />} >
-                    <Route path="/warkari" element={<Home />} ></Route>
-                    <Route path="temple" element={<TempleService />}></Route>
-                        <Route path="medical" element={<MedicalService />}></Route>
-                        <Route path="food" element={<FoodService />}></Route>
-                        <Route path="police" element={<PoliceService />}></Route>
-                        <Route path="sanitation" element={<SanitationService />}></Route>
-                        <Route path="stay" element={<StayService />}></Route>
-                        <Route path="water" element={<WaterService />}></Route>
-                        <Route path="travel" element={<TravelService />}></Route>
-                    <Route path="/warkari/services" element={<Services />} > </Route>
 
+                    <Route path="/warkari" element={<Home />} >
+                        <Route index element={<HomePage />}></Route>
+                        <Route path="donation" element={<DonationPage />}></Route>
+                        <Route path="liveVideo" element={<LiveVideo />}></Route>
+                        <Route path="Booking" element={<BookingPage />}></Route>
+                        <Route path="LostFound" element={<LostFoundPage />}></Route>
+                    </Route>
+
+                    <Route path="temple" element={<TempleService />}></Route>
+                    <Route path="medical" element={<MedicalService />}></Route>
+                    <Route path="food" element={<FoodService />}></Route>
+                    <Route path="police" element={<PoliceService />}></Route>
+                    <Route path="sanitation" element={<SanitationService />}></Route>
+                    <Route path="stay" element={<StayService />}></Route>
+                    <Route path="water" element={<WaterService />}></Route>
+                    <Route path="travel" element={<TravelService />}></Route>
+                    <Route path="/warkari/services" element={<Services />} > </Route>
                     <Route path="/warkari/emergency" element={<Emergency />} ></Route>
                     <Route path="/warkari/map" element={<Map />} ></Route>
                     <Route path="/warkari/notification" element={<Notification />} ></Route>
