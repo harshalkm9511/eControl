@@ -1,15 +1,14 @@
 const { validationResult } = require("express-validator");
 
-module.exports = async (req, res, next)=>{
-    const err = await validationResult(req);
+module.exports = async (req, res, next) => {
+    const result = await validationResult(req);
 
-    if(!err.isEmpty()){
+    if (result && result.errors.length > 0){
         return res.status(400).json({
-            status:"validation faild",
-            errors:err.array(),
-            success:false
-        }) ;
+            status: "validation faild",
+            errors: result.errors,
+            success: false
+        });
     }
-
     next();
 };

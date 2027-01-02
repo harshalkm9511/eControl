@@ -9,26 +9,26 @@ const Donations = TempleModels.Donation;
 const Darshans = TempleModels.Darshan;
 const Poojas = TempleModels.Pooja;
 
-// const temple = {
-//     templeName: "Vitthal Rukmini Mandir",
-//     address: "Pandharpur, Maharashtra",
-//     coordinates: [17.6805, 75.9224],
-//     rules: [
-//         "Maintain silence inside temple premises.",
-//         "Remove footwear before entering.",
-//         "Follow the queue system for darshan.",
-//         "Photography may be restricted.",
-//         "Maintain cleanliness.",
-//         "Follow temple authorities' instructions."
-//     ],
-//     helpDesk: {
-//         phone: "1234567890", 
-//         hours: 24
-//     }
-// };
+const temple = {
+    templeName: "Vitthal Rukmini Mandir",
+    address: "Pandharpur, Maharashtra",
+    coordinates: [17.6805, 75.9224],
+    rules: [
+        "Maintain silence inside temple premises.",
+        "Remove footwear before entering.",
+        "Follow the queue system for darshan.",
+        "Photography may be restricted.",
+        "Maintain cleanliness.",
+        "Follow temple authorities' instructions."
+    ],
+    helpDesk: {
+        phone: "1234567890", 
+        hours: 24
+    }
+};
 
 const schedule = {
-    tempId: "6b306c9b47cbac5c5cb2b9de",
+    tempId: "6b3880d7262fd2d74b805580",
     events: [
         {
             name: "Kakad Aarti",
@@ -50,7 +50,7 @@ const schedule = {
 };
 
 const templeStatus = {
-    tempId: "6b306c9b47cbac5c5cb2b9de",
+    tempId: "6b3880d7262fd2d74b805580",
     status: "opened",
     wait: 40,
     nextEvent: {
@@ -61,13 +61,13 @@ const templeStatus = {
 };
 
 const homeAlert = {
-    tempId: "6b306c9b47cbac5c5cb2b9de",
+    tempId: "6b3880d7262fd2d74b805580",
     message: "Special darshan arrangements are available."
 };
 
 const donations = [
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         donationType: "individual",
         purpose: "annaChatra",
         amount: 1000,
@@ -75,7 +75,7 @@ const donations = [
         mobile: "9876543210"
     },
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         donationType: "organisational",
         purpose: "goshala",
         amount: 5000,
@@ -83,7 +83,7 @@ const donations = [
         mobile: "9876543211"
     },
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         donationType: "individual",
         purpose: "general",
         amount: 2000,
@@ -94,7 +94,7 @@ const donations = [
 
 const darshanBookings = [
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         date: new Date("2027-01-15"),
         totalPilgrims: 4,
         mobile: "9876543210",
@@ -102,7 +102,7 @@ const darshanBookings = [
         address: "Pune, Maharashtra"
     },
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         date: new Date("2027-01-16"),
         totalPilgrims: 2,
         mobile: "9876543211",
@@ -110,7 +110,7 @@ const darshanBookings = [
         address: "Mumbai, Maharashtra"
     },
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         date: new Date("2027-01-17"),
         totalPilgrims: 6,
         mobile: "9876543212",
@@ -121,7 +121,7 @@ const darshanBookings = [
 
 const poojaBookings = [
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         date: new Date("2027-01-20"),
         totalPilgrims: 2,
         mobile: "9876543210",
@@ -130,7 +130,7 @@ const poojaBookings = [
         typeOfPooja: "tulsiPooja"
     },
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         date: new Date("2027-01-21"),
         totalPilgrims: 3,
         mobile: "9876543211",
@@ -139,7 +139,7 @@ const poojaBookings = [
         typeOfPooja: "nityaPooja"
     },
     {
-        tempId: "6b306c9b47cbac5c5cb2b9de",
+        tempId: "6b3880d7262fd2d74b805580",
         date: new Date("2027-01-22"),
         totalPilgrims: 5,
         mobile: "9876543212",
@@ -151,6 +151,7 @@ const poojaBookings = [
 
 module.exports = async () => {
     // let temple1 = await Temples.insertOne(temple);
+    // console.log(temple1);
 
     // let schedules_res = await Schedules.create(schedule);
     // console.log("-----------schedule data------------");

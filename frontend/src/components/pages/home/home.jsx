@@ -14,7 +14,7 @@ export default () => {
                 withCredentials: true
             }
         );
-        console.log(response);  
+        console.log(response);
     }
 
     useEffect(() => {
